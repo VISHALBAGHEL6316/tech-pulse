@@ -31,3 +31,4 @@ python -m http.server -d docs 8000   # open http://localhost:8000
 - Tune `CRITICAL_RE` / `FRAUD_RE` in `fetch_news.py` to change what gets flagged.
 - Change `max_age_days` and `max_items_per_category` in `feeds.json`.
 - Some feed URLs may change over time; the bot skips failed feeds and lists the count in the page footer.
+# techpluse
