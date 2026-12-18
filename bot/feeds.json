@@ -1,0 +1,60 @@
+{
+  "categories": {
+    "ai": {
+      "label": "AI Development",
+      "feeds": [
+        "https://openai.com/news/rss.xml",
+        "https://deepmind.google/blog/rss.xml",
+        "https://huggingface.co/blog/feed.xml",
+        "https://techcrunch.com/category/artificial-intelligence/feed/",
+        "https://venturebeat.com/category/ai/feed/",
+        "https://www.artificialintelligence-news.com/feed/",
+        "https://www.marktechpost.com/feed/",
+        "https://news.google.com/rss/search?q=Anthropic+OR+OpenAI+OR+Gemini+OR+%22new+AI+model%22+when:3d&hl=en-US&gl=US&ceid=US:en"
+      ]
+    },
+    "security": {
+      "label": "Breaches & Security",
+      "feeds": [
+        "https://feeds.feedburner.com/TheHackersNews",
+        "https://www.bleepingcomputer.com/feed/",
+        "https://krebsonsecurity.com/feed/",
+        "https://www.darkreading.com/rss.xml",
+        "https://www.securityweek.com/feed/",
+        "https://www.cisa.gov/cybersecurity-advisories/all.xml",
+        "https://news.google.com/rss/search?q=%22data+breach%22+OR+ransomware+OR+%22zero-day%22+when:2d&hl=en-US&gl=US&ceid=US:en"
+      ]
+    },
+    "jobs": {
+      "label": "Jobs & Hiring",
+      "feeds": [
+        "https://news.google.com/rss/search?q=tech+layoffs+when:7d&hl=en-US&gl=US&ceid=US:en",
+        "https://news.google.com/rss/search?q=AI+jobs+hiring+demand+when:7d&hl=en-US&gl=US&ceid=US:en",
+        "https://news.google.com/rss/search?q=software+engineer+job+market+when:7d&hl=en-US&gl=US&ceid=US:en",
+        "https://news.google.com/rss/search?q=India+IT+hiring+OR+layoffs+when:7d&hl=en-IN&gl=IN&ceid=IN:en"
+      ]
+    },
+    "fraud": {
+      "label": "Company Fraud",
+      "feeds": [
+        "https://www.sec.gov/news/pressreleases.rss",
+        "https://www.ftc.gov/feeds/press-release-consumer-protection.xml",
+        "https://news.google.com/rss/search?q=%22accounting+fraud%22+OR+%22securities+fraud%22+OR+%22company+fraud%22+when:7d&hl=en-US&gl=US&ceid=US:en",
+        "https://news.google.com/rss/search?q=startup+founder+charged+fraud+OR+%22SEC+charges%22+when:7d&hl=en-US&gl=US&ceid=US:en"
+      ]
+    },
+    "trending": {
+      "label": "Trending",
+      "feeds": [
+        "https://hnrss.org/frontpage?points=150"
+      ]
+    }
+  },
+  "github_trending": {
+    "queries": ["topic:llm", "topic:ai-agents", "topic:cybersecurity"],
+    "days": 14,
+    "per_query": 6
+  },
+  "max_age_days": 7,
+  "max_items_per_category": 40
+}

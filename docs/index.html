@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tech Pulse — AI, Security, Jobs &amp; Fraud</title>
+<style>
+  :root { --bg:#0d1117; --panel:#161b22; --line:#30363d; --text:#e6edf3; --muted:#8b949e; --accent:#58a6ff; --crit:#f85149; --fraud:#d29922; }
+  @media (prefers-color-scheme: light) {
+    :root { --bg:#f6f8fa; --panel:#fff; --line:#d0d7de; --text:#1f2328; --muted:#656d76; --accent:#0969da; --crit:#cf222e; --fraud:#9a6700; }
+  }
+  * { box-sizing:border-box; }
+  body { margin:0; background:var(--bg); color:var(--text); font:14px/1.5 -apple-system,Segoe UI,Roboto,sans-serif; }
+  header { padding:18px 24px 8px; display:flex; flex-wrap:wrap; gap:12px 24px; align-items:center; justify-content:space-between; }
+  h1 { font-size:20px; margin:0; }
+  .updated { color:var(--muted); font-size:12px; }
+  .bar { padding:0 24px 12px; display:flex; flex-wrap:wrap; gap:8px; align-items:center; position:sticky; top:0; background:var(--bg); z-index:2; border-bottom:1px solid var(--line); }
+  .bar input { flex:1 1 220px; max-width:360px; padding:7px 10px; border-radius:6px; border:1px solid var(--line); background:var(--panel); color:var(--text); }
+  .chip { padding:5px 12px; border-radius:999px; border:1px solid var(--line); background:var(--panel); color:var(--text); cursor:pointer; font-size:13px; }
+  .chip.on { background:var(--accent); border-color:var(--accent); color:#fff; }
+  .chip .n { opacity:.7; margin-left:4px; font-size:12px; }
+  main { display:grid; grid-template-columns:repeat(auto-fit,minmax(340px,1fr)); gap:16px; padding:16px 24px 40px; align-items:start; }
+  section { background:var(--panel); border:1px solid var(--line); border-radius:8px; overflow:hidden; }
+  section h2 { margin:0; padding:10px 14px; font-size:14px; border-bottom:1px solid var(--line); display:flex; justify-content:space-between; }
+  section h2 span { color:var(--muted); font-weight:400; }
+  .list { max-height:70vh; overflow:auto; }
+  article { padding:10px 14px; border-bottom:1px solid var(--line); }
+  article:last-child { border-bottom:0; }
+  article a { color:var(--text); text-decoration:none; font-weight:600; }
+  article a:hover { color:var(--accent); text-decoration:underline; }
+  .meta { color:var(--muted); font-size:12px; margin-top:2px; }
+  .sum { color:var(--muted); font-size:13px; margin-top:4px; display:-webkit-box; -webkit-line-clamp:2; -webkit-box-orient:vertical; overflow:hidden; }
+  .badge { display:inline-block; font-size:10px; font-weight:700; padding:1px 6px; border-radius:4px; margin-right:6px; text-transform:uppercase; color:#fff; vertical-align:1px; }
+  .badge.critical { background:var(--crit); } .badge.fraud { background:var(--fraud); }
+  .empty { padding:20px; color:var(--muted); text-align:center; }
+  footer { padding:0 24px 24px; color:var(--muted); font-size:12px; }
+</style>
+</head>
+<body>
+<header>
+  <h1>⚡ Tech Pulse</h1>
+  <div class="updated" id="updated"></div>
+</header>
+<div class="bar">
+  <input id="q" type="search" placeholder="Search all news…  (press / to focus)">
+  <span id="chips"></span>
+  <button class="chip" id="critOnly">Critical only</button>
+</div>
+<main id="grid"></main>
+<footer id="foot"></footer>
+<script>
+const DATA = {"generated": "2026-12-18T04:27:14.356739+00:00", "categories": {"ai": {"label": "AI Development", "items": []}, "security": {"label": "Breaches & Security", "items": []}, "jobs": {"label": "Jobs & Hiring", "items": []}, "fraud": {"label": "Company Fraud", "items": []}, "trending": {"label": "Trending", "items": []}, "repos": {"label": "Trending Repos", "items": [{"title": "walidboulanouar/freefall", "url": "https://github.com/walidboulanouar/freefall", "source": "★ 26,738 · Python", "time": "2026-12-15T00:03:35Z", "summary": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.", "flag": null}, {"title": "HKUDS/Game-Anything", "url": "https://github.com/HKUDS/Game-Anything", "source": "★ 8,247 · JavaScript", "time": "2026-12-06T05:12:35Z", "summary": "Game-Anything: Play Games. Learn Anything", "flag": null}, {"title": "51bodila/all-uncensored-ai", "url": "https://github.com/51bodila/all-uncensored-ai", "source": "★ 7,535 · Python", "time": "2026-12-10T16:25:28Z", "summary": "Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private.", "flag": null}, {"title": "erkamyaman/sleepytoken", "url": "https://github.com/erkamyaman/sleepytoken", "source": "★ 2,157 · Rust", "time": "2026-12-08T11:07:44Z", "summary": "Spends your leftover AI tokens while you sleep, turning the ideas in your notes into projects.", "flag": null}, {"title": "future-agi/omega", "url": "https://github.com/future-agi/omega", "source": "★ 1,864 · TypeScript", "time": "2026-12-10T07:24:56Z", "summary": "Next-generation open-source framework for long-running, self-improving autonomous AI agents and agent teams (Apache-2.0)", "flag": null}, {"title": "warpdotdev/open-factory-spec", "url": "https://github.com/warpdotdev/open-factory-spec", "source": "★ 1,621", "time": "2026-12-09T22:12:08Z", "summary": "Open Factory Spec is an open, declarative specification for building software factories.", "flag": null}, {"title": "gogoymh/ontology-anything", "url": "https://github.com/gogoymh/ontology-anything", "source": "★ 1,191 · Rust", "time": "2026-12-06T03:33:08Z", "summary": "Turn any data (text, PDF, Office, HWP, images, audio, video) into a verified, schema-grounded ontology with provenance — stateless Rust CLI, HTTP & gRPC engine.", "flag": null}, {"title": "51bodila/awesome-chatgpt-trading", "url": "https://github.com/51bodila/awesome-chatgpt-trading", "source": "★ 1,166 · Python", "time": "2026-12-11T21:31:11Z", "summary": "Two paths in one repo: learn quant trading from zero, or trade now with a team of AI trading agents (Vibe-Trading, TradingAgents, OpenAI Agents SDK) and GPT-6.3 Astra as the brain. Backtests, a bull…", "flag": null}, {"title": "nexu-io/opentv", "url": "https://github.com/nexu-io/opentv", "source": "★ 1,150 · TypeScript", "time": "2026-12-14T16:35:31Z", "summary": "🎬 Open-source Higgsfield & LibTV alternative — 200+ viral short drama & motion comic templates with 1-click remixable workflows. 🤖 Built for 20+ coding agents (Claude Code, Codex, DeepSeek) with $0…", "flag": null}, {"title": "Exploit-Garbage/Plumb", "url": "https://github.com/Exploit-Garbage/Plumb", "source": "★ 825 · Python", "time": "2026-12-12T12:06:44Z", "summary": "Autonomous multi-agent 0-day vulnerability research system for closed-source, self-hosted software — real deployment, live RCE verification, and full reasoning traces.", "flag": null}, {"title": "HACKER2025998/cvedeck", "url": "https://github.com/HACKER2025998/cvedeck", "source": "★ 496 · Rust", "time": "2026-12-05T08:42:29Z", "summary": "Every public vulnerability, exploit and patch in one offline desktop library for CTF players and pentesters: NVD, KEV, EPSS, Exploit-DB, Metasploit, nuclei, ATT&CK, Vulhub, Claude assistant.", "flag": null}, {"title": "dedimendoza/nsa-ghidra", "url": "https://github.com/dedimendoza/nsa-ghidra", "source": "★ 190 · Rust", "time": "2026-12-13T04:38:03Z", "summary": "Nsa Ghidra is a reverse engineering suite from the NSA for Windows that disassembles binaries and decompiles machine code, with a collaborative project server and version tracking for analysis teams.", "flag": null}, {"title": "Bit-group61/global-mapper", "url": "https://github.com/Bit-group61/global-mapper", "source": "★ 188 · Rust", "time": "2026-12-13T14:47:33Z", "summary": "Blue Marble Geographics offers Global Mapper as a GIS data conversion and mapping tool for Windows users, with terrain analysis and format support across vector and raster datasets.", "flag": null}, {"title": "R3DRUN3/loop", "url": "https://github.com/R3DRUN3/loop", "source": "★ 167 · Python", "time": "2026-12-10T09:49:31Z", "summary": "Kubernetes-Native Agentic Offensive Framework", "flag": null}, {"title": "Semyon487/red-giant-universe-2026", "url": "https://github.com/Semyon487/red-giant-universe-2026", "source": "★ 143 · Rust", "time": "2026-12-15T23:17:48Z", "summary": "Red Giant Universe 2026 collects Maxon's GPU-accelerated effects and transitions for Windows editors, adding motion graphics presets and updated film emulation looks.", "flag": null}]}}, "errors": ["https://openai.com/news/rss.xml: <urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)>", "https://deepmind.google/blog/rss.xml: <urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)>", "https://huggingface.co/blog/feed.xml: <urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)>", "https://techcrunch.com/category/artificial-intelligence/feed/: <urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)>", "https://venturebeat.com/category/ai/feed/: <urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)>", "https://www.artificialintelligence-news.com/feed/: <urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)>", "https://www.marktechpost.com/feed/: <urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)>", "https://news.google.com/rss/search?q=Anthropic+OR+OpenAI+OR+Gemini+OR+%22new+AI+model%22+when:3d&hl=en-US&gl=US&ceid=US:en: <urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)>", "https://feeds.feedburner.com/TheHackersNews: <urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)>", "https://www.bleepingcomputer.com/feed/: <urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)>", "https://krebsonsecurity.com/feed/: <urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)>", "https://www.darkreading.com/rss.xml: <urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)>", "https://www.securityweek.com/feed/: <urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)>", "https://www.cisa.gov/cybersecurity-advisories/all.xml: <urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)>", "https://news.google.com/rss/search?q=%22data+breach%22+OR+ransomware+OR+%22zero-day%22+when:2d&hl=en-US&gl=US&ceid=US:en: <urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)>", "https://news.google.com/rss/search?q=tech+layoffs+when:7d&hl=en-US&gl=US&ceid=US:en: <urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)>", "https://news.google.com/rss/search?q=AI+jobs+hiring+demand+when:7d&hl=en-US&gl=US&ceid=US:en: <urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)>", "https://news.google.com/rss/search?q=software+engineer+job+market+when:7d&hl=en-US&gl=US&ceid=US:en: <urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)>", "https://news.google.com/rss/search?q=India+IT+hiring+OR+layoffs+when:7d&hl=en-IN&gl=IN&ceid=IN:en: <urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)>", "https://www.sec.gov/news/pressreleases.rss: <urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)>", "https://www.ftc.gov/feeds/press-release-consumer-protection.xml: <urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)>", "https://news.google.com/rss/search?q=%22accounting+fraud%22+OR+%22securities+fraud%22+OR+%22company+fraud%22+when:7d&hl=en-US&gl=US&ceid=US:en: <urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)>", "https://news.google.com/rss/search?q=startup+founder+charged+fraud+OR+%22SEC+charges%22+when:7d&hl=en-US&gl=US&ceid=US:en: <urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)>", "https://hnrss.org/frontpage?points=150: <urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)>"]};
+const $ = s => document.querySelector(s);
+const esc = s => String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+let active = 'all', critOnly = false;
+
+function ago(iso) {
+  const m = Math.max(0, (Date.now() - new Date(iso)) / 60000);
+  if (m < 60) return Math.round(m) + 'm ago';
+  if (m < 1440) return Math.round(m / 60) + 'h ago';
+  return Math.round(m / 1440) + 'd ago';
+}
+function safeUrl(u) { return /^https?:\/\//i.test(u) ? u : '#'; }
+
+function render() {
+  const q = $('#q').value.trim().toLowerCase();
+  const cats = Object.entries(DATA.categories).filter(([k]) => active === 'all' || active === k);
+  $('#grid').innerHTML = cats.map(([k, c]) => {
+    const items = c.items.filter(i =>
+      (!critOnly || i.flag) &&
+      (!q || (i.title + ' ' + i.summary + ' ' + i.source).toLowerCase().includes(q)));
+    const rows = items.map(i => `
+      <article>
+        <a href="${safeUrl(i.url)}" target="_blank" rel="noopener noreferrer">
+          ${i.flag ? `<span class="badge ${i.flag}">${i.flag}</span>` : ''}${esc(i.title)}</a>
+        <div class="meta">${esc(i.source)} · ${ago(i.time)}</div>
+        ${i.summary ? `<div class="sum">${esc(i.summary)}</div>` : ''}
+      </article>`).join('') || '<div class="empty">Nothing matches.</div>';
+    return `<section><h2>${esc(c.label)} <span>${items.length}</span></h2><div class="list">${rows}</div></section>`;
+  }).join('');
+}
+
+function init() {
+  $('#updated').textContent = 'Updated ' + new Date(DATA.generated).toLocaleString();
+  const chips = [['all', 'All']].concat(Object.entries(DATA.categories).map(([k, c]) => [k, c.label]));
+  $('#chips').innerHTML = chips.map(([k, l]) => {
+    const n = k === 'all' ? '' : `<span class="n">${DATA.categories[k].items.length}</span>`;
+    return `<button class="chip ${k === active ? 'on' : ''}" data-k="${k}">${esc(l)}${n}</button>`;
+  }).join(' ');
+  $('#chips').onclick = e => {
+    const b = e.target.closest('[data-k]'); if (!b) return;
+    active = b.dataset.k; init(); render();
+  };
+  $('#foot').textContent = DATA.errors.length ? `${DATA.errors.length} source(s) failed on the last run.` : '';
+}
+$('#q').addEventListener('input', render);
+$('#critOnly').onclick = e => { critOnly = !critOnly; e.target.classList.toggle('on', critOnly); render(); };
+document.addEventListener('keydown', e => { if (e.key === '/' && document.activeElement.id !== 'q') { e.preventDefault(); $('#q').focus(); } });
+init(); render();
+</script>
+</body>
+</html>
