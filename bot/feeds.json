@@ -4,11 +4,11 @@
       "label": "AI Development",
       "feeds": [
         "https://openai.com/news/rss.xml",
-        "https://deepmind.google/blog/rss.xml",
+        "https://blog.google/technology/google-deepmind/rss/",
         "https://huggingface.co/blog/feed.xml",
         "https://techcrunch.com/category/artificial-intelligence/feed/",
-        "https://venturebeat.com/category/ai/feed/",
-        "https://www.artificialintelligence-news.com/feed/",
+        "https://www.technologyreview.com/topic/artificial-intelligence/feed/",
+        "https://feed.infoq.com/ai-ml-data-eng/",
         "https://www.marktechpost.com/feed/",
         "https://news.google.com/rss/search?q=Anthropic+OR+OpenAI+OR+Gemini+OR+%22new+AI+model%22+when:3d&hl=en-US&gl=US&ceid=US:en"
       ]
@@ -38,7 +38,7 @@
       "label": "Company Fraud",
       "feeds": [
         "https://www.sec.gov/news/pressreleases.rss",
-        "https://www.ftc.gov/feeds/press-release-consumer-protection.xml",
+        "https://www.justice.gov/news/rss",
         "https://news.google.com/rss/search?q=%22accounting+fraud%22+OR+%22securities+fraud%22+OR+%22company+fraud%22+when:7d&hl=en-US&gl=US&ceid=US:en",
         "https://news.google.com/rss/search?q=startup+founder+charged+fraud+OR+%22SEC+charges%22+when:7d&hl=en-US&gl=US&ceid=US:en"
       ]
