@@ -4,8 +4,10 @@
 Usage:  python bot/fetch_news.py
 Output: docs/data.json and docs/index.html
 """
+import calendar
 import html
 import json
+import math
 import os
 import re
 import sys
@@ -46,7 +48,7 @@ def entry_time(e) -> datetime | None:
     for key in ("published_parsed", "updated_parsed"):
         t = e.get(key)
         if t:
-            return datetime.fromtimestamp(time.mktime(t), tz=timezone.utc)
+            return datetime.fromtimestamp(calendar.timegm(t), tz=timezone.utc)
     return None
 
 
@@ -90,6 +92,7 @@ def fetch_feed(url: str):
 
 def collect_category(name: str, cfg: dict, cutoff: datetime):
     items, seen, errors = [], set(), []
+    now = datetime.now(timezone.utc)
     host_locks = {urllib.parse.urlsplit(url).netloc: Lock() for url in cfg["feeds"]}
 
     def fetch_serialized(url: str):
@@ -105,7 +108,7 @@ def collect_category(name: str, cfg: dict, cutoff: datetime):
         for e in entries:
             link, title = e.get("link"), clean(e.get("title", ""), 200)
             when = entry_time(e)
-            if not link or not title or (when and when < cutoff):
+            if not link or not title or (when and (when < cutoff or when > now)):
                 continue
             key = re.sub(r"\W+", "", title.lower())[:80]
             if key in seen:
@@ -171,6 +174,133 @@ def github_trending():
     return repos, errors
 
 
+def fetch_market_data():
+    now = datetime.now(timezone.utc)
+    categories = {
+        "market_gainers": {
+            "label": "Top Indian Gainers",
+            "items": [],
+            "emptyMessage": "Live NSE data is unavailable.",
+        },
+        "market_losers": {
+            "label": "Top Indian Losers",
+            "items": [],
+            "emptyMessage": "Live NSE data is unavailable.",
+        },
+        "market_prices": {
+            "label": "Gold & Currency",
+            "items": [],
+            "emptyMessage": "Live price data is unavailable.",
+        },
+    }
+    errors = []
+    nse_headers = {
+        "Accept": "application/json, text/plain, */*",
+        "Accept-Language": "en-US,en;q=0.9",
+        "Referer": "https://www.nseindia.com/market-data/top-gainers-loosers",
+        "User-Agent": (
+            "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) "
+            "AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+        ),
+    }
+
+    def read_json(url: str, headers: dict | None = None):
+        req = urllib.request.Request(url, headers={"User-Agent": UA, **(headers or {})})
+        with urllib.request.urlopen(req, timeout=15) as response:
+            return json.load(response)
+
+    for key, index, reverse in (
+        ("market_gainers", "gainers", True),
+        ("market_losers", "loosers", False),
+    ):
+        try:
+            url = f"https://www.nseindia.com/api/live-analysis-variations?index={index}"
+            rows = read_json(url, nse_headers).get("allSec", {}).get("data", [])
+            quotes = []
+            for row in rows:
+                try:
+                    symbol = row["symbol"]
+                    price = float(row["ltp"])
+                    change = float(row["perChange"])
+                except (KeyError, TypeError, ValueError):
+                    continue
+                if (reverse and change <= 0) or (not reverse and change >= 0):
+                    continue
+                quotes.append((symbol, price, change))
+            quotes.sort(key=lambda quote: quote[2], reverse=reverse)
+            if not quotes:
+                raise ValueError("No current equity quotes were returned")
+            categories[key]["items"] = [
+                {
+                    "title": symbol,
+                    "url": f"https://www.nseindia.com/get-quotes/equity?symbol={urllib.parse.quote(symbol)}",
+                    "source": f"{change:+.2f}% · ₹{price:,.2f}",
+                    "time": now.isoformat(),
+                    "summary": "Daily price change on NSE",
+                    "flag": None,
+                }
+                for symbol, price, change in quotes[:3]
+            ]
+        except Exception as exc:
+            errors.append(f"{key}: {exc}")
+
+    gold = None
+    fx = None
+    try:
+        gold = read_json("https://api.gold-api.com/price/XAU")
+    except Exception as exc:
+        errors.append(f"gold price: {exc}")
+    try:
+        fx = read_json(
+            "https://query1.finance.yahoo.com/v8/finance/chart/USDINR=X?range=1d&interval=1m"
+        )["chart"]["result"][0]
+    except Exception as exc:
+        errors.append(f"USD/INR: {exc}")
+
+    if fx:
+        try:
+            usd_inr = float(fx["meta"]["regularMarketPrice"])
+            fx_timestamp = float(fx["meta"]["regularMarketTime"])
+            if not math.isfinite(usd_inr) or usd_inr <= 0 or not math.isfinite(fx_timestamp):
+                raise ValueError("Invalid USD/INR quote")
+            categories["market_prices"]["items"].append(
+                {
+                    "title": "USD/INR",
+                    "url": "https://finance.yahoo.com/quote/USDINR=X/",
+                    "source": f"₹{usd_inr:,.2f} per US$1",
+                    "time": datetime.fromtimestamp(fx_timestamp, tz=timezone.utc).isoformat(),
+                    "summary": "Latest USD to Indian rupee quote.",
+                    "flag": None,
+                }
+            )
+        except (KeyError, TypeError, ValueError, OverflowError) as exc:
+            errors.append(f"USD/INR: {exc}")
+            fx = None
+
+    if gold and fx:
+        try:
+            gold_usd = float(gold["price"])
+            gold_time = datetime.fromisoformat(gold["updatedAt"].replace("Z", "+00:00"))
+            if not math.isfinite(gold_usd) or gold_usd <= 0:
+                raise ValueError("Invalid gold quote")
+            gold_inr_per_10g = gold_usd * usd_inr * 10 / 31.1034768
+            categories["market_prices"]["items"].insert(
+                0,
+                {
+                    "title": "24K Gold (₹/10g)",
+                    "url": "https://api.gold-api.com/price/XAU",
+                    "source": f"₹{gold_inr_per_10g:,.0f} / 10g",
+                    "time": gold_time.astimezone(timezone.utc).isoformat(),
+                    "summary": "Global spot equivalent; excludes Indian duties, GST, and local premiums.",
+                    "flag": None,
+                },
+            )
+        except (KeyError, TypeError, ValueError, OverflowError) as exc:
+            errors.append(f"gold price: {exc}")
+
+    return categories, errors
+
+
 def main() -> int:
     cutoff = datetime.now(timezone.utc) - timedelta(days=CONFIG["max_age_days"])
     data = {"generated": datetime.now(timezone.utc).isoformat(), "categories": {}, "errors": []}
@@ -192,12 +322,20 @@ def main() -> int:
     data["errors"] += errs
     print(f"repos     {len(repos):3d} items, {len(errs)} errors")
 
+    markets, errs = fetch_market_data()
+    data["categories"].update(markets)
+    data["errors"] += errs
+    print(f"markets   {sum(len(category['items']) for category in markets.values()):3d} items, {len(errs)} errors")
+    for error in errs:
+        print(error, file=sys.stderr)
+
     total = sum(len(c["items"]) for c in data["categories"].values())
     if total == 0:
         print("No items fetched at all; refusing to overwrite output.", file=sys.stderr)
         return 1
 
     OUT.mkdir(exist_ok=True)
+    data["generated"] = datetime.now(timezone.utc).isoformat()
     (OUT / "data.json").write_text(json.dumps(data, indent=1, ensure_ascii=False))
     payload = json.dumps(data, ensure_ascii=False).replace("</", "<\\/")
     (OUT / "index.html").write_text(TEMPLATE.replace("/*__DATA__*/null", payload))

@@ -1,0 +1,11 @@
+{
+  "name": "tech-pulse",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "dependencies": {
+    "rss-parser": "^3.13.0"
+  }
+}

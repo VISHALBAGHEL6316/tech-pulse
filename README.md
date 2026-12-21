@@ -1,12 +1,13 @@
 # ⚡ Tech Pulse
 
-A bot that collects the latest news on **AI development, security breaches, jobs, company fraud and trending tech**
-and publishes it as a single static page (`docs/index.html`). No server, no API keys.
+A bot and serverless function that collect the latest news on **AI development, security breaches, jobs, company fraud and trending tech**
+and publish it as a dashboard (`docs/index.html`). No server to manage or API keys required.
 
 ## How it works
 
 - `bot/feeds.json` – all sources (RSS feeds, Google News queries, GitHub search). Edit to add or remove sources.
-- `bot/fetch_news.py` – fetches feeds in parallel, de-duplicates, flags critical security items and fraud cases, writes `docs/data.json` and `docs/index.html`.
+- `bot/fetch_news.py` – refreshes the saved news snapshot and writes `docs/data.json` and `docs/index.html`.
+- `netlify/functions/news.mjs` – fetches news and live market data when the dashboard loads on Netlify.
 - `bot/template.html` – the one-page dashboard (search, category filter, "Critical only", light/dark).
 - `.github/workflows/update.yml` – re-runs the bot every 3 hours and commits the result.
 
@@ -15,8 +16,13 @@ and publishes it as a single static page (`docs/index.html`). No server, no API 
 ```bash
 pip install -r requirements.txt
 python bot/fetch_news.py
-python -m http.server -d docs 8000   # open http://localhost:8000
+npm install
+npx netlify-cli dev                  # open http://localhost:8888
 ```
+
+The Netlify Function refreshes all news sources on page load (with a short shared cache to limit upstream requests). The saved snapshot is shown if live fetching fails. A plain static server or GitHub Pages cannot run the function and will show the latest committed snapshot instead.
+
+The market section shows the top three NSE daily gainers and losers, USD/INR, and a 24K gold spot equivalent in INR per 10g. The gold conversion excludes Indian duties, GST, and local premiums; it is not a retail quote or personal portfolio P&L.
 
 ## Publish free on GitHub Pages
 
@@ -27,7 +33,7 @@ python -m http.server -d docs 8000   # open http://localhost:8000
 
 ## Publish on Netlify
 
-Netlify uses `netlify.toml` to publish `docs/`, so the dashboard opens at the site root. No build command is needed: the generated files are already committed to the repository.
+Netlify uses `netlify.toml` to publish `docs/` and deploy the news function. The dashboard opens at the site root and refreshes news on load. The scheduled GitHub Action continues updating the static snapshot for GitHub Pages and as a fallback.
 
 ## Customise
 

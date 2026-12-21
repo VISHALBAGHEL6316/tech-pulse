@@ -49,7 +49,7 @@
 <main id="grid"></main>
 <footer id="foot"></footer>
 <script>
-const DATA = /*__DATA__*/null;
+let DATA = /*__DATA__*/null;
 const $ = s => document.querySelector(s);
 const esc = s => String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 let active = 'all', critOnly = false;
@@ -69,15 +69,39 @@ function render() {
     const items = c.items.filter(i =>
       (!critOnly || i.flag) &&
       (!q || (i.title + ' ' + i.summary + ' ' + i.source).toLowerCase().includes(q)));
+    const emptyMessage = c.items.length ? 'Nothing matches.' : (c.emptyMessage || 'Nothing matches.');
     const rows = items.map(i => `
       <article>
         <a href="${safeUrl(i.url)}" target="_blank" rel="noopener noreferrer">
           ${i.flag ? `<span class="badge ${i.flag}">${i.flag}</span>` : ''}${esc(i.title)}</a>
         <div class="meta">${esc(i.source)} · ${ago(i.time)}</div>
         ${i.summary ? `<div class="sum">${esc(i.summary)}</div>` : ''}
-      </article>`).join('') || '<div class="empty">Nothing matches.</div>';
+      </article>`).join('') || `<div class="empty">${esc(emptyMessage)}</div>`;
     return `<section><h2>${esc(c.label)} <span>${items.length}</span></h2><div class="list">${rows}</div></section>`;
   }).join('');
+}
+
+async function loadLatest() {
+  $('#updated').textContent = 'Fetching latest news…';
+  try {
+    const response = await fetch('/.netlify/functions/news');
+    if (!response.ok) throw new Error(`News service returned HTTP ${response.status}`);
+    const latest = await response.json();
+    if (
+      typeof latest.generated !== 'string' ||
+      !latest.categories ||
+      !Array.isArray(latest.errors)
+    ) {
+      throw new Error('News service returned an invalid response');
+    }
+    DATA = latest;
+    init();
+    render();
+  } catch (error) {
+    console.error('Could not refresh live news:', error);
+    $('#updated').textContent = `Live refresh failed · saved snapshot from ${new Date(DATA.generated).toLocaleString()}`;
+    $('#foot').textContent = `Could not fetch live news (${error.message}); showing the saved snapshot.`;
+  }
 }
 
 function init() {
@@ -97,6 +121,7 @@ $('#q').addEventListener('input', render);
 $('#critOnly').onclick = e => { critOnly = !critOnly; e.target.classList.toggle('on', critOnly); render(); };
 document.addEventListener('keydown', e => { if (e.key === '/' && document.activeElement.id !== 'q') { e.preventDefault(); $('#q').focus(); } });
 init(); render();
+loadLatest();
 </script>
 </body>
 </html>
