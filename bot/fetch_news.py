@@ -10,11 +10,14 @@ import os
 import re
 import sys
 import time
+import urllib.error
 import urllib.parse
 import urllib.request
 from concurrent.futures import ThreadPoolExecutor
 from datetime import datetime, timedelta, timezone
+from email.utils import parsedate_to_datetime
 from pathlib import Path
+from threading import Lock
 
 import feedparser
 
@@ -47,21 +50,54 @@ def entry_time(e) -> datetime | None:
     return None
 
 
+def retry_delay(error: Exception, attempt: int) -> float | None:
+    delay = 2 ** attempt
+    if isinstance(error, urllib.error.HTTPError):
+        if error.code not in {429, 500, 502, 503, 504}:
+            return None
+        retry_after = error.headers.get("Retry-After", "").strip() if error.headers else ""
+        if retry_after.isdecimal():
+            return int(retry_after)
+        if retry_after:
+            try:
+                retry_at = parsedate_to_datetime(retry_after)
+                return max(0, retry_at.timestamp() - time.time())
+            except (TypeError, ValueError, OverflowError):
+                pass
+        return delay
+    reason = error.reason if isinstance(error, urllib.error.URLError) else error
+    return delay if isinstance(reason, (TimeoutError, ConnectionError)) else None
+
+
 def fetch_feed(url: str):
-    try:
-        req = urllib.request.Request(url, headers={"User-Agent": UA})
-        with urllib.request.urlopen(req, timeout=20) as r:
-            parsed = feedparser.parse(r.read())
-        source = clean(parsed.feed.get("title", urllib.parse.urlparse(url).netloc), 60)
-        return url, source, parsed.entries, None
-    except Exception as exc:  # one bad feed must never kill the run
-        return url, "", [], str(exc)
+    for attempt in range(3):
+        try:
+            req = urllib.request.Request(url, headers={"User-Agent": UA})
+            with urllib.request.urlopen(req, timeout=20) as response:
+                parsed = feedparser.parse(response.read())
+            if not parsed.version or (parsed.bozo and not parsed.entries):
+                return url, "", [], "Response was not a readable RSS or Atom feed"
+            source = clean(parsed.feed.get("title", urllib.parse.urlparse(url).netloc), 60)
+            return url, source, parsed.entries, None
+        except Exception as exc:  # one bad feed must never kill the run
+            delay = retry_delay(exc, attempt)
+            if isinstance(exc, urllib.error.HTTPError):
+                exc.close()
+            if attempt == 2 or delay is None or delay > 10:
+                return url, "", [], str(exc) or type(exc).__name__
+            time.sleep(delay)
 
 
 def collect_category(name: str, cfg: dict, cutoff: datetime):
     items, seen, errors = [], set(), []
+    host_locks = {urllib.parse.urlsplit(url).netloc: Lock() for url in cfg["feeds"]}
+
+    def fetch_serialized(url: str):
+        with host_locks[urllib.parse.urlsplit(url).netloc]:
+            return fetch_feed(url)
+
     with ThreadPoolExecutor(max_workers=8) as pool:
-        results = list(pool.map(fetch_feed, cfg["feeds"]))
+        results = list(pool.map(fetch_serialized, cfg["feeds"]))
     for url, source, entries, err in results:
         if err:
             errors.append(f"{url}: {err}")
@@ -138,11 +174,19 @@ def github_trending():
 def main() -> int:
     cutoff = datetime.now(timezone.utc) - timedelta(days=CONFIG["max_age_days"])
     data = {"generated": datetime.now(timezone.utc).isoformat(), "categories": {}, "errors": []}
+    successful_feeds = 0
     for name, cfg in CONFIG["categories"].items():
         items, errs = collect_category(name, cfg, cutoff)
         data["categories"][name] = {"label": cfg["label"], "items": items}
         data["errors"] += errs
+        successful_feeds += len(cfg["feeds"]) - len(errs)
         print(f"{name:9s} {len(items):3d} items, {len(errs)} feed errors")
+        for error in errs:
+            print(error, file=sys.stderr)
+    if successful_feeds == 0:
+        print("No RSS or Atom feeds could be read; refusing to overwrite output.", file=sys.stderr)
+        return 1
+
     repos, errs = github_trending()
     data["categories"]["repos"] = {"label": "Trending Repos", "items": repos}
     data["errors"] += errs

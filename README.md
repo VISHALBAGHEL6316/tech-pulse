@@ -25,10 +25,14 @@ python -m http.server -d docs 8000   # open http://localhost:8000
 3. Settings → Actions → General → Workflow permissions: **Read and write**.
 4. Actions tab → "Update Tech Pulse" → Run workflow. Your page goes live at `https://<user>.github.io/<repo>/`.
 
+## Publish on Netlify
+
+Netlify uses `netlify.toml` to publish `docs/`, so the dashboard opens at the site root. No build command is needed: the generated files are already committed to the repository.
+
 ## Customise
 
 - Change the schedule in the workflow `cron`.
 - Tune `CRITICAL_RE` / `FRAUD_RE` in `fetch_news.py` to change what gets flagged.
 - Change `max_age_days` and `max_items_per_category` in `feeds.json`.
-- Some feed URLs may change over time; the bot skips failed feeds and lists the count in the page footer.
+- The bot logs failed feeds and counts them in the page footer. If every news feed fails, it exits without replacing the published snapshot.
 # techpluse
