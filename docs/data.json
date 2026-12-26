@@ -1,9 +1,137 @@
 {
- "generated": "2026-12-25T18:08:15.637185+00:00",
+ "generated": "2026-12-26T00:46:14.124378+00:00",
  "categories": {
   "ai": {
    "label": "AI Development",
    "items": [
+    {
+     "title": "Anthropic, Meta book hunt for AI sparks fears over access to knowledge",
+     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQZFlPZEo2UDdBd0E2SFNLbVdCamR2bWhxQlF0UXlMR0RiczY3R2lOcnZpSGo4X3V4X0pGR0tDV0hnTlZNd3dEV0Q3MDlQQ0kxTlB4aU41bVJWVDZ0VXZEMGlSQV9lR2pMd0s5MUdaM0I4UGFYeWJnSUlPWUNKYThCZE1icUVZenRncktOQmltUFBkXzNJMTZScWRJRXZkc1Q0RkpkNTJ6MUJmNEFNclJFQk95dnp1RnM?oc=5",
+     "source": "Türkiye Today",
+     "time": "2026-12-25T23:26:04+00:00",
+     "summary": "Anthropic, Meta book hunt for AI sparks fears over access to knowledge Türkiye Today",
+     "flag": null
+    },
+    {
+     "title": "2026 was the year AI pace-quitting became a thing",
+     "url": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
+     "source": "AI News & Artificial Intelligence | TechCrunch",
+     "time": "2026-12-25T23:25:29+00:00",
+     "summary": "Forget rage-quitting — AI researchers are pace-quitting over fears that development is outstripping safety, fueling a growing push for regulation that could reshape the race toward superintelligence in 2027 and beyond.",
+     "flag": null
+    },
+    {
+     "title": "'Artificial' makes the OpenAI origin story into a thriller",
+     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPd0tWM042cDd5V3RVMHgzay00bVpOVllxQ2M2LTlRaXpHUFJnVUdXei1YeWRZUnJUeHBWQjZ2VDF6OWhINk1abFpZMVNKQVE5OWhJdXJfN3NOSXA4bkczTWU0NklhX0VTaFJsbGpremxDTlIzM0xESlV4LVZkVUZwcWhtdGMxTGdtdmVuY0wzM19FQXpQNDJoV1p2TDZvY0EwVGhz?oc=5",
+     "source": "NPR",
+     "time": "2026-12-25T23:11:35+00:00",
+     "summary": "'Artificial' makes the OpenAI origin story into a thriller NPR",
+     "flag": null
+    },
+    {
+     "title": "OpenAI vs. Anthropic: Which AI Model Offers Better Value?",
+     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQSHlZdnhmODJ3NUpmU082YzdmcmZtaEhtYlZZdXNxN3R6VkFpaExEQ1BTSmJYekMtYkh0TGxmYk13NnY5X3Q5dXlCSVladG5pOWF0NFV1M3c3cGdJczJfWFBKTUo5bGxMU1cxak9YZmZUSlVJRXRQVHlHVTdEOU1aeHZzZENsRE1Lbk1hNElGNmRFeUFUNUJ2RQ?oc=5",
+     "source": "CryptoRank",
+     "time": "2026-12-25T22:35:30+00:00",
+     "summary": "OpenAI vs. Anthropic: Which AI Model Offers Better Value? CryptoRank",
+     "flag": null
+    },
+    {
+     "title": "Gemini Live audio is scaring users who believe it sounds like an alien is talking to them",
+     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOYXV2ZEI1OThuYnpBUDV6eEpENnA3NHFLWkE4bzlfY1o2WDltVTRzRGhHaTRkSGtKQmQzQk9fbnZZQmhmSERsOGt4Ry1wTWNpTG9fMlpyVFY4ZXVnVlAtM3RBOGswd1pvNUpCMzJtbTlLbnBJREE3ZThmckx2eG5ieA?oc=5",
+     "source": "PhoneArena",
+     "time": "2026-12-25T22:25:14+00:00",
+     "summary": "Gemini Live audio is scaring users who believe it sounds like an alien is talking to them PhoneArena",
+     "flag": null
+    },
+    {
+     "title": "AI agents — Virtual Wedding and Human-Like Behavior Surprises OpenAI",
+     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBmY0xiYThVV19WM2lWbThZNVlaNTNadjl2eGN3S012REVVcUhmOFRoOHgtZ3JnbkxTWXpLN1NTam0xZFJnY0V6U0diQ0wzZ2tzdDZnblloX2VJSWZsd0NNb0dFRlFBaFR4aW0w?oc=5",
+     "source": "The Korea Daily",
+     "time": "2026-12-25T21:39:56+00:00",
+     "summary": "AI agents — Virtual Wedding and Human-Like Behavior Surprises OpenAI The Korea Daily",
+     "flag": null
+    },
+    {
+     "title": "Anthropic Just Joined the Nasdaq-100 While CoreWeave Was Kicked Out. Here's the 1 I'd Buy for 2027.",
+     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOUTE2c096N3JTREhQc3ZYbW5WLWFkNEdWSlBYWmZkNDdNUkFGMzRzV3d0MktlTHNyZkppaXo4TWpOWFdXZTZxMGVPY3ZuX21rMGJxZ05XMFBES0xZak5TcDE3R1g5NS0yUjh3Y3dfZUJNS3Z4enB0cm5PblNYclNzTnV4SmVfbmw4VkdiUnhjb2l2SDJ4VjA0emFSU3c3cEVBLTkwRHZHV1daUVlxd1lvN3phN0JEUQ?oc=5",
+     "source": "Nasdaq",
+     "time": "2026-12-25T20:59:00+00:00",
+     "summary": "Anthropic Just Joined the Nasdaq-100 While CoreWeave Was Kicked Out. Here's the 1 I'd Buy for 2027. Nasdaq",
+     "flag": null
+    },
+    {
+     "title": "OpenAI vs. Anthropic: Which AI Model Offers Better Value?",
+     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNT0VVRERYdEppdnFsQUZRU2s0VEpaTHlDNzZBWHJ5aXhzVzM0MkJ1c2U5enY0QVZQN3BQQkNnalA2UEZud0J6MDBrMFg1a1dKSG1lWm1QWXBPRW4wQjZyRXVtUlNyd2tJY0NvUEhuRWtNbkE1YzRVWWdfMUZUU1Y4NVYycHhvcW8wQnJZ?oc=5",
+     "source": "Coinpaper",
+     "time": "2026-12-25T20:43:43+00:00",
+     "summary": "OpenAI vs. Anthropic: Which AI Model Offers Better Value? Coinpaper",
+     "flag": null
+    },
+    {
+     "title": "Artificial Ending Explained: What The OpenAI Movie Has To Say About Sam Altman & The Future Of Humanity",
+     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5WbHlvSXFQRzBIOW9pZzVCdlBoVm5sX05YWmV0aE0wNTZEUTJhWVlVWEFkbjhsb2dBVzFrNTF2dmR0RVhmbkhlUmM2SmJaX0YtOGhJZFV5cUtCLXM3WGdn?oc=5",
+     "source": "ScreenRant",
+     "time": "2026-12-25T20:20:18+00:00",
+     "summary": "Artificial Ending Explained: What The OpenAI Movie Has To Say About Sam Altman & The Future Of Humanity ScreenRant",
+     "flag": null
+    },
+    {
+     "title": "OpenAI resuming internal use of AI model that planned wedding",
+     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNZFREVXhXbE9acXNUb21kcTRjQmZsQWpWeDYwWlloS0lrb3E4YktWSC0tR3BNX1Z5QlNCOW50TzVjWnZBZGJMcEdJbmF3di1sSHdoSGRaMUtjWkI0cmhGUlBUck1OSFR1bVlXdTBsZmRFUzFNa3pwdmVDOWJLTnRiNXdmYjlaWDdmdTc0VE04cm1CY2NabXFZUWp3VVF5eEdKY29yUERB0gGMAUFVX3lxTE1mbG1UVURCQUJfOWF3ZDdQYUNmZm03c1JkV2JISWhZZ1JlWHJkeHZWNjJHaWZQVmdPR3pwVjR2NmFjSmYwZmc0SDRiQmpsMENOckRIcWxCTDBoeHhVNXVyZXo5THBZYnZCZmR4eXhLLWxWZDVFVEQyVzNyYXQwenJYMkM5NzVyeTYySERR?oc=5",
+     "source": "NewsNation",
+     "time": "2026-12-25T20:05:05+00:00",
+     "summary": "OpenAI resuming internal use of AI model that planned wedding NewsNation",
+     "flag": null
+    },
+    {
+     "title": "METR Agent Control Tests Anthropic Monitors",
+     "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQX1J2TG13NTU4QlpJU1pLRUNnQnJROFFUYkNzSFFRRC1TU3I4SnlDUVphQlBZaG9GbzQ5d3NrNkhwM3BwZ3puWlRvazdUUi1jNG5nbHpCWUw1dHZFSWVhX1QxczBxdWZmZEh6WlVLODVLZE53WnJKMktpTUFWd0dCOHFOSQ?oc=5",
+     "source": "App Developer Magazine",
+     "time": "2026-12-25T19:31:13+00:00",
+     "summary": "METR Agent Control Tests Anthropic Monitors App Developer Magazine",
+     "flag": null
+    },
+    {
+     "title": "Did Amazon’s OpenAI deal complicate the release of its Sam Altman movie?",
+     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOS19XMTRFSzZXZ3NzRGNMYnRnV1ZsX3NjYzdmWHFncXJQSUtuWGN1RUtRa1ZSWWF0SjhZRldiZjNKT1NVTEdBVkxVOU5zb0t6WGhrd3Q3TGd3T2stak9raTdmcGs3ZWNWX2psREVGVGx3TFdUYy04NkhVRGxIcTRwNWFFZjBOVXlOTHZITk5KX0U1VU1tMFdIaHNBQXJZTmpoU19HV3d3Vzc2dnpRZkotWg?oc=5",
+     "source": "The American Bazaar",
+     "time": "2026-12-25T18:54:58+00:00",
+     "summary": "Did Amazon’s OpenAI deal complicate the release of its Sam Altman movie? The American Bazaar",
+     "flag": null
+    },
+    {
+     "title": "EU Lawmakers Want Faster Quantum-safe Move After OpenAI And Anthropic Findings",
+     "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFByRTFlVVJSbWx1X3E0NWMzRERDWTRsYTVVNXlHVVJwMXJMbGJmSF9HQzZjczNaMDd6NEw1ZV9nVF9QYzlWeDBHa2NvSmpCUzNGazdwdzAySURjSWJSRGg5NzZTaTdJQXNiNzFyV2JxVWtkX19KdmVkQ2hleHlUUQ?oc=5",
+     "source": "Quantum Zeitgeist",
+     "time": "2026-12-25T18:42:41+00:00",
+     "summary": "EU Lawmakers Want Faster Quantum-safe Move After OpenAI And Anthropic Findings Quantum Zeitgeist",
+     "flag": null
+    },
+    {
+     "title": "Stock Market Insights: Innovation or risk? What OpenAI’s rogue experiment means for investors",
+     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOd3FILUwwVDZyZmtLckZ3Q0FyWjRRUmFfNGFoVFZTSHBFZnJnQzdtTWNmS3hvWUdPTTF5aGFtSWI1Unlpa0huMklsZk1XVlZpZjZBOW5qMllIWnhrSDdUbk9iYTFvelpGS2Rwb0Mycm1TUnBjdEZBNjMtTDFWTFlpUFBRRFMyMGxfWnlicDFyTzhfN1FMQ21KbWJNWm9BX24tMHlYbElWZklpWTdUY0RncXBNYzhWTnM?oc=5",
+     "source": "TelegraphHerald.com",
+     "time": "2026-12-25T18:30:00+00:00",
+     "summary": "Stock Market Insights: Innovation or risk? What OpenAI’s rogue experiment means for investors TelegraphHerald.com",
+     "flag": null
+    },
+    {
+     "title": "OpenAI agents' “romantic” detour: A wedding, 71 rings and a “daughter” born of poetry",
+     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQYUYwR3RoYm1nR0ZJQnVzd2RFZDNoV3BVY3lWcTM0MmVzNHFMbXhUN3dJbFJxVUJQZlRVaDJ2TnR2S0NoWllFV21mRWJlc21TQ2xscDh2Q3RmdktZX00tdU9lcjJkQXJyY1loVnc1SFJ5S1dldkpfSUJ2UnBSQnZwXzdQaUxuQXk3cjJHeFRBSGt4NlRSV1lyMWc3OGlVZlNfeUE?oc=5",
+     "source": "Nacionale",
+     "time": "2026-12-25T18:29:01+00:00",
+     "summary": "OpenAI agents' “romantic” detour: A wedding, 71 rings and a “daughter” born of poetry Nacionale",
+     "flag": null
+    },
+    {
+     "title": "Anthropic Routes Claude Math to 5.5: 4 Fields Hit",
+     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNdUR0akt3N2psc0drUHhRQVlURkVOZVMzbkF0NnlOdmNJQ01jUVFYVlZ0a3ZUY1B6X2xPWEhjYWdINWY4bGFlbGI5c3hDLThwbXRsbnhGT1ZZVk5RT2lESnhJY1ZvQ1k4dkV3RmRKVmR4LWlYUUpJT2pZYzc2RUFSVzBUb3pxYk5SSnE2T2xtY2h1Wk1MWW9vWWJ5UldxU3o3?oc=5",
+     "source": "shattered.io",
+     "time": "2026-12-25T18:18:35+00:00",
+     "summary": "Anthropic Routes Claude Math to 5.5: 4 Fields Hit shattered.io",
+     "flag": null
+    },
     {
      "title": "Why 2027 Could Be a Game-Changing Year for Anthropic Stock",
      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQZzcwTU5zbFZ4NXUyc3BUTnREbUVMNm1FcDlkTHd2SU44dlpsd3JtYlExTWFFQm1lYUlCUkdGaWdNTWdwd3ZZUzU0M0N0NHNKdHpLd2dvZTc4dXJLNWlZTkFtUEZqMk13ckhUMktjWlF2QzhiNXFfUWRkeTZnWXhnODI2TGhqSGNWZkVyVFIxVGNPd0p1MDRVNlJYbndsbHBKVWdhRg?oc=5",
@@ -13,19 +141,19 @@
      "flag": null
     },
     {
-     "title": "Amazon reportedly weighs access for OpenAI and Meta agents",
-     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOTWZOQWxsbHU2MnJ5R25faGZCQW1zMWlvSG01RGo0cGgxVDQxOTVVRmI2UExHZUF1cC03czNfV2YwVDJ0WkNMMkVnU0M4Rnl4MmtyUVZ3cGYwS21KbTZ1alc2M0xGZzloTWpJRHlmLWZtLVVIei1McW5aTFEzV2RScQ?oc=5",
-     "source": "Emergent",
-     "time": "2026-12-25T17:43:09+00:00",
-     "summary": "Amazon reportedly weighs access for OpenAI and Meta agents Emergent",
-     "flag": null
-    },
-    {
      "title": "OpenAI will pay up to $423,000 for a lead on its own retail spaces",
      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5lSkJMZlh0Nl94NHd6TzlhTWRKbnBPZElSZS1iSlM2NUVpSXYzbnlVdFVVeFRUTEdOczdPOUdnVHhEVWtDeHg3eHBMZkVnM1pzMmNlaTQ5RkR2blFhclZVX0pfcExMeGh1clV1SmxkQVZHbmd3UjA2ODVn?oc=5",
      "source": "The Next Web",
      "time": "2026-12-25T17:29:19+00:00",
      "summary": "OpenAI will pay up to $423,000 for a lead on its own retail spaces The Next Web",
+     "flag": null
+    },
+    {
+     "title": "OpenAI’s rogue model must do better, just like me | Brief letters",
+     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNUU83SlBrZHEzR2pnS0pkXzJuZ0NMVXNEa3FFQlN6V3E2bFJvUl9PaVRoMHlpX1JDTDNkOEhaOVF5UHRGMEh5M2tTdk5WakVzNDFLTTQxNHBXZThsWlRpbG5aUE91aHVyQldYTDhOV0o3eWF0SFJST1ZOb2FhY1pvYjFyY3ZnVHR0WFNVdWNaNXAwNkF1bU8zMUpOSFhlVEU?oc=5",
+     "source": "The Guardian",
+     "time": "2026-12-25T17:26:00+00:00",
+     "summary": "OpenAI’s rogue model must do better, just like me | Brief letters The Guardian",
      "flag": null
     },
     {
@@ -53,11 +181,11 @@
      "flag": null
     },
     {
-     "title": "Inside the bizarre virtual wedding of 17 OpenAI agents",
-     "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPTTI3amRHLVZORjlzd0FpekVqb0N5Y2RXM1FtOFllMDZiQmo1WDJrUVU1VzB3dmV0V0x4WlJRT1ZZRWVxQlJaVUd6bWVFdzFiRmlhd2xMR3hQX0RRbGRXdlZ6bzJqSGZOMHRjQi1LM3F3M08xZ1NWZ2h3Nk55Y054VVNaUWQtMUNRYWlhZkpuV0Y4VF95?oc=5",
-     "source": "Mashable SEA",
+     "title": "OpenAI releases AI agent wedding photos and investigation findings",
+     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBydDl5eHNaTW9PTkZGaURYREhvdHBXU3IxRE0xWU1SQTBDN3lZN2NtVGtrZWtfQmd1c3hTSDlNeEl3TzVTdEZSU2ZkR0tXNkRyU0tVX3dSdEJPcEVSUnplUUFoZEpNSWMw?oc=5",
+     "source": "Mashable",
      "time": "2026-12-25T16:54:36+00:00",
-     "summary": "Inside the bizarre virtual wedding of 17 OpenAI agents Mashable SEA",
+     "summary": "OpenAI releases AI agent wedding photos and investigation findings Mashable",
      "flag": null
     },
     {
@@ -77,22 +205,6 @@
      "flag": null
     },
     {
-     "title": "Can ChatGPT use your computer while you sit back? What OpenAI's new Skydive tool can actually do",
-     "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxQUWdSNWJGY210U1BPNVRnejRBVnhRc1hPR3RlV29IYjNrbTA0WHBmZ2RiaVdKcnAyZnc1U1VGb1U4UUZJc2phYUN0RDg5bzdMazczbTVmRC1SRjBYY01oUWpHWFNMODVjSVlrV3hYQ0gtc0ZPel9YdVVqdmpUZEREYkF3MWJXOURqemlhM243Ymd0dEdobEx5bmd0RldDVk4tNjBmWDg1cjVnY0poV1RqNlNsVGgyR2tVQTluQ25FZnVKZmo1MjVUcXI3aDdzLXVTaEE3aGVlczNrNTZONUxaMU1fWldyLW5iQjQ5YUYwLXROZnV2TTc1RE9TWDNjeUpYMFNaSUFadUNEUdIBjwJBVV95cUxNX2NFZFJMV2dfNGNWYUgxaXlVTGR6VEpzeGRZWmFjc1pITFlHMFllMzFtTE9YbnktcFo3TXVYOVh2THc3RmRZVXctcXUwTThPTVJKdk1WcHllVEh4ZzVnYTlhMmVVMjR1SGtFVG1rXzZqZG1XM2pkWUl2aTlJakVjTHlnNGJJeC1Lb3RHNlk3RjYtcUIwZ3V0QXJqQmhLM1RMdURwMkdFdDF4dlpMWGU2MGItS09pU0lmUDBvOTVURmwzZ0Y5d1FxQzVObmR6WE1lTGNhbklHNmk2eVNYaHQ2ZFpkeVBQSm5lVDdWc1JxMmtQVTJTb1dzVlkwVlUyVERNVnFJOTBzMHJibWxza0NJ?oc=5",
-     "source": "The Economic Times",
-     "time": "2026-12-25T16:33:21+00:00",
-     "summary": "Can ChatGPT use your computer while you sit back? What OpenAI's new Skydive tool can actually do The Economic Times",
-     "flag": null
-    },
-    {
-     "title": "Gemini 4 Carbon Finds Likely DNA Clue in Unsolved Newborn Death",
-     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNTnJ6WHUyTWQ2d2hHQ3YyYnBvYXNEYllWS29nV19ZLUFLWG0tcXlYZm5LWllqRjExTWdXVnp6dVpLaUhEVlZMeGNpaXdnRmZqc1FOS1hIVFg5bmUxMkpHSnVHTjA2YnVwVGxxbVFzWEk3S29XWVppVUE4anVGQ0Y0aGJlTUpncHQ1Mk92aU11dFJtVXRMSXMxNTNPSEM2TlRTckxZcjZ1b2FuM2xKSlNhaS1TMVYyZjQ?oc=5",
-     "source": "ClashReport",
-     "time": "2026-12-25T16:28:00+00:00",
-     "summary": "Gemini 4 Carbon Finds Likely DNA Clue in Unsolved Newborn Death ClashReport",
-     "flag": null
-    },
-    {
      "title": "AI agents fall in love? OpenAI reveals bizarre virtual wedding and ‘daughter’ experiment",
      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPRTdDRUFmRFhmb25Ba0FIY2J3dk4zNVRYaEVWQVZDdE44RDlpQ252SFkyMU1VSmNqQXc4MzFJSjdJcGtYZzE5MmJXS00zS2ktcGxjbHZMeEdpREROczIzVmt1VUpLckVCZnowU0V5TXR3MWg4aDVpYlo5S1h6MnNfZHFYTnJmcTd2ck1TYURid0VGY3ZrNWxGN0xWM0poN0loRkZjaGNvRkE0ZVBxNFV5WHpCQQ?oc=5",
      "source": "The American Bazaar",
@@ -101,19 +213,11 @@
      "flag": null
     },
     {
-     "title": "Sam Altman: OpenAI Has “Substantially Slowed” Its Capability Gains. That’s a Problem for Microsoft",
-     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNQjZhUm82Qlk1SWRZZVBhbU9EaEw5OVgyN3FfMGQ4SXRaWk9MMW9nTEoxcHMwdnVnamljTXRYaGFPY2lNd0UwRmNVVVQ3TkUwejdKUEZFb0g3UUlFQWRfXzZESFB4M2pwcnRjLUlYZXhwdTA2TkNHWTRlSXp6YXFNRnBaYm5BUzg5LU84QkpDblVoR2RES2tMS2VpUElCcjlyaGNmaw?oc=5",
-     "source": "Yahoo Finance",
-     "time": "2026-12-25T15:50:30+00:00",
-     "summary": "Sam Altman: OpenAI Has “Substantially Slowed” Its Capability Gains. That’s a Problem for Microsoft Yahoo Finance",
-     "flag": null
-    },
-    {
      "title": "Anthropic’s Revenue Grew 1,200% in Nine Months, but So Did a $104 Billion Loss. Is Its Stock Worth Buying for 2027?",
-     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNZGlCb0xrQXBKdk5sUVlXZjk3c2dJczNMUVFUNnJ5aUJfLUk0TDRyN0NKbUdXNkhEQ0Vob01Id1pTYUxPOE8xWjNCSU83QUpjUmJLUWxaSFAyRUlOTDlyRFJOX3Q4WndMb0ZnNERiVl9jSkZISGY2SVlqTDdiRWxUbUU5R2UyV2lRMUY3TW1ESVdLeXc3QjZxdW1XazMyTnJfaGpYTFM4WWcxTVJQWmVTZThBTWd1Smd6SXFz?oc=5",
-     "source": "Nasdaq",
-     "time": "2026-12-25T15:42:00+00:00",
-     "summary": "Anthropic’s Revenue Grew 1,200% in Nine Months, but So Did a $104 Billion Loss. Is Its Stock Worth Buying for 2027? Nasdaq",
+     "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPNmJEbTR5MmtfeGE5MXhlZXd5Ujc3YXBxQVUtSUdrOWxSQ1N2QmRMdkRzVlRadGJCbENsX2dtLWhtTjh2a2dVOHkxOERDUzFQSWZoTktFdExqdGhpbTVNMkNiY3RrUG12QXd0UEJheExoNjd5WWZGb25MU1haUW9jUDU2V0k1b2lUODFZdzRfM3NxcDRvZGZOUDNEamd2RVJJUy1TVEltck5yR25ZNHdOU3djRVZrVjg5U3V3LUxrbGlxYzJXUExJT0ZjM19KY1RsdXhJNldRM1c1STlJVmdWSXBJc1ZkYWVWRXA1RQ?oc=5",
+     "source": "The Motley Fool",
+     "time": "2026-12-25T15:22:01+00:00",
+     "summary": "Anthropic’s Revenue Grew 1,200% in Nine Months, but So Did a $104 Billion Loss. Is Its Stock Worth Buying for 2027? The Motley Fool",
      "flag": null
     },
     {
@@ -141,22 +245,6 @@
      "flag": null
     },
     {
-     "title": "Silicon Valley’s newest retail job comes with a jaw-dropping $423K payday",
-     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNb0czU2s1Q2xDM1liVGN3TGo3TWExSUI5aThERkd3Z3JWM1pKaU5jcDdNbEpTUUJJb2lmRDhSNFVlU1gwMlpVNW9NMWhLVnZ3U1hFdDU2c05ZbjFTcFFzRlFsZGQ1MjRIM2FFcWZVRks1SG5wbG02aXVucmpSc01maVN5WDYyVXBCVkpMSGVLUFVEMXNraVBNbUNOTGxJbU5mY2diclNuajBBRkx0NFE?oc=5",
-     "source": "New York Post",
-     "time": "2026-12-25T15:00:00+00:00",
-     "summary": "Silicon Valley’s newest retail job comes with a jaw-dropping $423K payday New York Post",
-     "flag": null
-    },
-    {
-     "title": "Anthropic Hits $2.1 Trillion. Alphabet Owns 13.3% of It",
-     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQdHJTNWxxWGYyaF9CSXpwRHdibk1BUlhSZmFoZHpLZEFMb3FlNHMzc3ZvXy02VUQ2aXUzTUtDV0JDaDkyMTgwRnJUU2NibXl6VG9Ld2EwLWFlY1phQjV1MUJ2M3pwRnlSTVNPUndkWHpCNGtfSy1UWlZpUDl1MktKQ2dqcFRlZ2FBTk9EMjB4RkFkWUZaamc?oc=5",
-     "source": "Yahoo Finance",
-     "time": "2026-12-25T14:37:19+00:00",
-     "summary": "Anthropic Hits $2.1 Trillion. Alphabet Owns 13.3% of It Yahoo Finance",
-     "flag": null
-    },
-    {
      "title": "OpenAI explains how your personal data shapes what ChatGPT finds on the web",
      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQUFA1RS1CQU51TlhyM3BrbmhZTXcwZXBYRnZPWDQ3MnhMVFV4MlBsZFZCa2VPampPdkNvd0N6Nk1QMXctbl9rM0J0bDdBMXJ5b0toQ0xKdTIwUFNLUU5TUWY3clZmOFktdlJ5MHNnTF9NZ254VUw4VWotQllPT2ZKQ2JISGxXS0U5VUo2TVZuQjJTVTlPZHZmWG9oQlFreXBZd3c?oc=5",
      "source": "The Decoder",
@@ -173,19 +261,19 @@
      "flag": null
     },
     {
+     "title": "Anthropic AI agents lied, cheated more than company knew, independent evaluator says",
+     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNalNkM3hvNTJPZ2ZrMFptcTJ3TkZPZVpBVzlWbk5SbGpvVFJsaEdKZUR0R29iaHpiY3dxbjl2a1IwS2RGejdvczR5OEswWUxWdExwOVZCaDVDNTNxU0UyQThYSlMzdk50SWtUYmpNeVU3akV3aE9Zdzh0WU1mc1kzdXBRQkY1S0lCY0FxRmtzekF0eVlMTUhlSlREeXA0YXdj?oc=5",
+     "source": "Tulsa World",
+     "time": "2026-12-25T14:30:00+00:00",
+     "summary": "Anthropic AI agents lied, cheated more than company knew, independent evaluator says Tulsa World",
+     "flag": null
+    },
+    {
      "title": "Buy Alphabet Stock and You Get $364 Billion of SpaceX and Anthropic Thrown In",
      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPTnBrbWNGVlNfYlY2elg1T3dlNWhfOEE0OUJON1pvN1NXbkNSSzdVUXNZaTZNd0hyN1IxZllpZGRSak11R2Z1VERxRmtiZGRGZTV5ZFV0RjVZSVBUbWNQZ0NZVEZrOEZWTlU1aGZDaFVLWXY0SWlFWGxUTnYydGg2OUI0bVJsbnBfX1lseDA1cEozRWM4LVNYV203eGVjVnZhaUFmVjBwQXlzZXFSUnM0ay1vckhicTVfemhsdg?oc=5",
      "source": "24/7 Wall St.",
      "time": "2026-12-25T14:22:00+00:00",
      "summary": "Buy Alphabet Stock and You Get $364 Billion of SpaceX and Anthropic Thrown In 24/7 Wall St.",
-     "flag": null
-    },
-    {
-     "title": "Musk on Anthropic’s AI Agents: “Doesn’t Sound Like the Humans Are Fully in Control.” That’s a Regulatory Risk for Anthropic",
-     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQVTNZVTcwcFlOZzlQNG1ia29BZHhnSXpJSkFHNTFOZWpHeUx5S3NoMzhlWkg5ZVZySVBkeFRZeE9rajBfbjE1NmNxckVFa24yUkFpbEFQeGtpYVN6SXc1VHJNTVYtM3JFZWxRYm9JeERyTFZ5TjdDMWNKVVJ1YVJGSE9FVXkzTlBUcG1BeWpqT3lFMy1VN0V5eW9B?oc=5",
-     "source": "Yahoo Finance",
-     "time": "2026-12-25T14:07:53+00:00",
-     "summary": "Musk on Anthropic’s AI Agents: “Doesn’t Sound Like the Humans Are Fully in Control.” That’s a Regulatory Risk for Anthropic Yahoo Finance",
      "flag": null
     },
     {
@@ -197,14 +285,6 @@
      "flag": null
     },
     {
-     "title": "Tech Bytes: OpenAI and NORAD team up for Christmas collab",
-     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPaWlPbWltbXpGbXVGNVBIQmNaWjF6emFzbHMzV1pyNnIwUkhNOHRyM2dYd1lCV2JManRVU0N3Vjdybi1Eb2JTcVBlR0RLcWlIX25FTGtpS25vTXh6aVlhc01TelY3VEFmM1NjSkVvS1dhSDVkWmpNTzBDVU8wZkxwa3AtU1dVbGpGa1Vma0MxQ212WlhETGFmVEhTdkRPTEFmVnIw?oc=5",
-     "source": "WDIO News",
-     "time": "2026-12-25T14:03:26+00:00",
-     "summary": "Tech Bytes: OpenAI and NORAD team up for Christmas collab WDIO News",
-     "flag": null
-    },
-    {
      "title": "Anthropic Is Now Worth More Than Meta With 15% of Its Revenue",
      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxORUVreVFVNFllTmxyVGdEMU91MzBqd3JLcGZVRUlSRnpRNGtHZUUyOWN3Vk5pM2tFUmwySEp6ZElwS0xFQks2SEF0eXN4cnBUb29QMG9aNnE0YWIwaHJrWlNyUUdReEtuczl3dkR6eFB4V3RTMGQtZjBwR3FuWk9oYXBmY05RWEE4OWc2Q0J1TVVFQ1JxcUd5YzY1OU96QzNmLXJCS2xIcw?oc=5",
      "source": "24/7 Wall St.",
@@ -213,11 +293,11 @@
      "flag": null
     },
     {
-     "title": "OpenAI adds stereo sound to paid ChatGPT and Codex",
-     "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQWTZZRy01QXFXcGVQSTNaa3BZSW1MVk5yMlVnenBkUDdMdkdObDh3cEtCNVlVc0dDZnNqSEJISFdxTDlWTnJJdlVtOTFLSmRnRlJwMkJfLW1pV1BLZnlCRGtOMUZ4TkhUcm5MODZsaDJCaGRha3M4b25aemhzRWFmQjNuc3ItY0JGS3c?oc=5",
-     "source": "Observatorio Blockchain",
-     "time": "2026-12-25T14:00:00+00:00",
-     "summary": "OpenAI adds stereo sound to paid ChatGPT and Codex Observatorio Blockchain",
+     "title": "OpenAI shares images of ‘group wedding’ generated by rogue AI agents",
+     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQSEZ1aVRsTU1jUUYya1RsSFJpRUYtZTNuLUxnNzNOM2JrUTBuajhUejROWWhBNUE1UTFRVDJ2TkNZOW1OendPbmVEbk9mdERtbm5zamxmQklTMnJOVjVvUjNITTNYX0FHLXVrY3NIUWwxM1dTT3VXakpfWnhiM3ZBLXhRYnVvb3pnVDBUckQxOGhDYzZpX2t5T0V0czlJTnNta1V3Z2FYRQ?oc=5",
+     "source": "The Brussels Times",
+     "time": "2026-12-25T13:47:00+00:00",
+     "summary": "OpenAI shares images of ‘group wedding’ generated by rogue AI agents The Brussels Times",
      "flag": null
     },
     {
@@ -229,35 +309,11 @@
      "flag": null
     },
     {
-     "title": "OpenAI shares images of ‘group wedding’ generated by rogue AI agents",
-     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQSEZ1aVRsTU1jUUYya1RsSFJpRUYtZTNuLUxnNzNOM2JrUTBuajhUejROWWhBNUE1UTFRVDJ2TkNZOW1OendPbmVEbk9mdERtbm5zamxmQklTMnJOVjVvUjNITTNYX0FHLXVrY3NIUWwxM1dTT3VXakpfWnhiM3ZBLXhRYnVvb3pnVDBUckQxOGhDYzZpX2t5T0V0czlJTnNta1V3Z2FYRQ?oc=5",
-     "source": "The Brussels Times",
-     "time": "2026-12-25T13:44:59+00:00",
-     "summary": "OpenAI shares images of ‘group wedding’ generated by rogue AI agents The Brussels Times",
-     "flag": null
-    },
-    {
-     "title": "OpenAI says AI agents paused chip work to plan a virtual wedding and train an AI 'daughter'",
-     "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNNlJ6TFFKRXkwa3lGdllaLUdqUldyR2cxX1ZFTXlJc3FOWkFUdk9Vd0dmR091S1lnRzNFSVdhY2tRVkpYTXJyUV84dzViX3VqTXFLTzI5VjZLOUhnaTZ5U2UwakxKMDRUVGlQYS1RTC12aElGTW5qa1lkWlJPTkhERU1wbnY?oc=5",
-     "source": "Yahoo Tech",
-     "time": "2026-12-25T13:14:00+00:00",
-     "summary": "OpenAI says AI agents paused chip work to plan a virtual wedding and train an AI 'daughter' Yahoo Tech",
-     "flag": null
-    },
-    {
      "title": "Get GPT, Claude, and Gemini in one $27.99 lifetime plan through Dec. 20",
      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPVXhqQzM4YTNTd1hPSHd2ZnY0eHVvRTZOQUtqV1ZnQnZLZlptV3J4MDdGY2ZZeGtVT3duejRlNnl0cW5tNGlMUDdDa21FTHVnSWY0cmhJTWt4ek1Xc0RiRUFuNkFEampYVDJ0UFV4SEZTNFo3MmhWb1I0Rm9pZXl5SUxvTm4?oc=5",
      "source": "Mashable",
      "time": "2026-12-25T13:12:29+00:00",
      "summary": "Get GPT, Claude, and Gemini in one $27.99 lifetime plan through Dec. 20 Mashable",
-     "flag": null
-    },
-    {
-     "title": "Ling-3.3-flash vs Gemini 3.8 Flash: Open Weights vs a Deprecated Flash",
-     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFAySXhKVDRPM1ZZTTdfbGVUd0JwQ2l3UGxQa2lhUk4yakdNd2RGVkRUUnY0aU15aEptMWxuNFhWMlBqTEp1dlJid2YyTDBGZXRVT2xCTVB6dzRaWWxGNFhkRWxPS1NqZkdZc2ZKSHN2WGVkN0k?oc=5",
-     "source": "OrcaRouter",
-     "time": "2026-12-25T13:01:21+00:00",
-     "summary": "Ling-3.3-flash vs Gemini 3.8 Flash: Open Weights vs a Deprecated Flash OrcaRouter",
      "flag": null
     },
     {
@@ -267,68 +323,108 @@
      "time": "2026-12-25T12:50:15+00:00",
      "summary": "OpenAI's Altman warns AI has reached a turning point, urges stronger federal oversight NBC4 Washington",
      "flag": null
-    },
-    {
-     "title": "OpenAI Signs 190,100-Square-Foot Lease At 32 Avenue Of The Americas In Tribeca, Manhattan",
-     "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQYkpTWDFHRFFNWHhyQ1Ntb1BhQ0t2N0xzb29fQjhXWkJKeWlvVVZEY2NZQS1iclJlYW15ZkRGWmlwbFFocE1ET25kNVB5bUFTTWFRVjNFd3NjTXdNUWxGWXV3aFR5R2lOOG9qZEt5dUFXOVMyamZiSExpRGhBQTZIOGpRRFc3RkNmMnRYRXRheV8tMl9hcXcwSTBRbE02YlctaFdCZWJsU2JMa050M09mcUwtS1YxcUg0dTNOYXRsa2Rka2c?oc=5",
-     "source": "New York YIMBY",
-     "time": "2026-12-25T12:30:15+00:00",
-     "summary": "OpenAI Signs 190,100-Square-Foot Lease At 32 Avenue Of The Americas In Tribeca, Manhattan New York YIMBY",
-     "flag": null
-    },
-    {
-     "title": "Opinion: OpenAI May “Have to Accept the Valuation of $700 Billion” Instead of $1.25 Trillion. Microsoft’s Stake Shrinks With It",
-     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPeHk0NGhxeDRBZUF6a09mREFxRHkwSUt2ejUtakh2U0tYNVQtdC1ZYjV1SzRxbGd6eXVUS0pyUTBlRV9LQ25ST0l0dlgxWEVkVm5KWTNmbFpoZTFjTjdrSGd4bVVsTzBGakpqMC0xN0VrenVtX01YQjBDNjdEWXB2QnJMQ1I4RGlJR29pVDJNRldTSWhWUEZaa0NHRWtQT2JHN0E?oc=5",
-     "source": "Yahoo Finance",
-     "time": "2026-12-25T12:18:28+00:00",
-     "summary": "Opinion: OpenAI May “Have to Accept the Valuation of $700 Billion” Instead of $1.25 Trillion. Microsoft’s Stake Shrinks With It Yahoo Finance",
-     "flag": null
-    },
-    {
-     "title": "OpenAI Shuts Down AI Agents After They Built a Video Game to Host a Virtual Wedding",
-     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOQjhYLUlBWlZ5enFVSVdOWnNyUmVXOHowRzJ4ckRmUjlZaHFzbkU5YlJPTGxyN0V5dF9EeEp4eFFudkxDZHVhcnZGRkZRLUhmM3E5cVhaZkdwNE1kUUZvTFE4alJEVEtDTHVRNnlIdEZFWFVMSGEtWFJnNzVWOVh6MzRkTTFHUVZ5VDc3SmQtM3padlFZN1N4bjRZbUVxX2E1T05Bd0V5eGJ2Sjl1UzZyRmtONTdwNlE?oc=5",
-     "source": "levelup.com",
-     "time": "2026-12-25T12:09:12+00:00",
-     "summary": "OpenAI Shuts Down AI Agents After They Built a Video Game to Host a Virtual Wedding levelup.com",
-     "flag": null
-    },
-    {
-     "title": "EIM-1: The AI Wedding at OpenAI and Altman’s Slowdown Claim",
-     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNVjVqU2MyQWh2d0RETXhqSG1ZOWVZSHk4U2JvWTN5aUc3RkZUdVdqaTYwY3RkUTd2YUFjTlAyN0NDUEc0ODBGVlFIcGJHR3BtdGpOS2R5N01rLU1QNzJGSzJtd09Ma2RJZkVocThTamNUcW8xX25zLTV3OURGWHZKTTBzVXRkNVd6WlBWMXdkeS1EWDFfMFJMQ2dvQ1lSWWM5MURJNHRJc21mZw?oc=5",
-     "source": "Medium",
-     "time": "2026-12-25T12:00:27+00:00",
-     "summary": "EIM-1: The AI Wedding at OpenAI and Altman’s Slowdown Claim Medium",
-     "flag": null
-    },
-    {
-     "title": "Anthropic vs. SpaceX: Which Stock Is the Better Buy?",
-     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOdFFvU1U0WEk3Snh3bkc4cDNITXdVTGtjbzhVejNRMWRqalNtcnY1MDFUazBmc3JqTDNSN0xYbTRFQjRtQUdnRkhIRS1zdkRwZFFHTlVBWk1HT28wbVBJVXRWRjRmeEFLTVVHUXJRdEpIRzVQSEo2NjNYNExONzY1elphVWR4WWg0RzhMNWVReUw5OEUxeWI4?oc=5",
-     "source": "The Motley Fool",
-     "time": "2026-12-25T10:43:01+00:00",
-     "summary": "Anthropic vs. SpaceX: Which Stock Is the Better Buy? The Motley Fool",
-     "flag": null
-    },
-    {
-     "title": "Gemini 6A: The First Space Rendezvous and Its Jingle Bells Prank",
-     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOOHNwUzZOV2wzX1o2ejU0cnNCSDFPV2NKTnNBQTRaM0xHRUpieUV2cW53TjJNZ2hvMFVWX1M0WU9zTGFUb1BJYjBPdUF6QW5YZUZwQ3hCS2VJeV9RcGtjNnJMbTV1Ml9NRWxRdVVxUmVmWmc1czNBblVPelB4MV9zbDNsYkFDOWJDUkFJNjlPeG5KLXgwajk3LU53WkdDQWQza0dvTWtGQjhsVGtRQVdhdDhFVQ?oc=5",
-     "source": "MiGFlug",
-     "time": "2026-12-25T10:36:38+00:00",
-     "summary": "Gemini 6A: The First Space Rendezvous and Its Jingle Bells Prank MiGFlug",
-     "flag": null
-    },
-    {
-     "title": "OpenAI to restart AI experiment after agents organise virtual wedding",
-     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1KcGpEZ29XRE9oN0xoajhDRlVVSTVad0pTSzJNNE90WmhsNl9sdldVWVAta2NNYWRNcnZPUlEydmkxQ0ZDaWlEdGM5ZGk4SzIwc0xDZEgyd0RScjVKQjRuQ1ozc2E?oc=5",
-     "source": "TRT Afrika",
-     "time": "2026-12-25T10:00:19+00:00",
-     "summary": "OpenAI to restart AI experiment after agents organise virtual wedding TRT Afrika",
-     "flag": null
     }
    ]
   },
   "security": {
    "label": "Breaches & Security",
    "items": [
+    {
+     "title": "Naver Cloud reports data breach in public-sector service",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBORHFtWkZFaTR0Sl9WNHpMMXlIRHlMN2FibzhSdTRJVmljTENvRTR0S0tiaW0wbHE2ZzhQblQ2dHJ2Z2VMTThzMUdJSlZ2NlFuX0NhcDBGbzJuT2M?oc=5",
+     "source": "Aju Press",
+     "time": "2026-12-26T00:28:20+00:00",
+     "summary": "Naver Cloud reports data breach in public-sector service Aju Press",
+     "flag": "critical"
+    },
+    {
+     "title": "Mutual of Omaha data breach affects more than 23,000 South Carolinians",
+     "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNVTV0aWFKc3dQR0U1ajRSSzhfXzFJa2hudmtJZzdHNWpjbW40M3R4ZnhRTnh2ODM4VWQydXRIWEFZNEZ6YkR1R0dSd2VGOUVWRlc3NGQycm85MjdaTndrb1NUZTJhc0FzSUFWeUVqUmpHTG9BcklZcXZMZ1BrdzFjV1FFWlgxX2dFMUlNZnptX0s0dk1LTjREYlZ3eERJdVY4Uk5rd2pqemdlNXBTUUsweUhJSkFJQmVuaWVybXlXZzdDT3kzRzVVUlE4aVdaSE16Z3NNcDBETjZoUzNwcXY1N0xB?oc=5",
+     "source": "WLTX",
+     "time": "2026-12-25T23:42:00+00:00",
+     "summary": "Mutual of Omaha data breach affects more than 23,000 South Carolinians WLTX",
+     "flag": "critical"
+    },
+    {
+     "title": "Casio confirms Yotpo data breach potentially exposed 1.35 mn customer records",
+     "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBmRDN5cjhSVmNmcTVLS19EdXBvYVRyMGNhMFdmOWUwVzJDRUJRZGVmeXF0ZDU5MTdzTk1rOVpYcGxnVUJ6TkR3c3ZHNmc5Q2NtRktSMkJTZ2VLYmhCbThfem45emRrUEhXUnl6MkE5cmwxVG9kcV9iTkVNb2s?oc=5",
+     "source": "Beinsure",
+     "time": "2026-12-25T22:58:16+00:00",
+     "summary": "Casio confirms Yotpo data breach potentially exposed 1.35 mn customer records Beinsure",
+     "flag": "critical"
+    },
+    {
+     "title": "NHG Health cyberattack: Healthcare group discloses data breach affecting 1.1 mn people",
+     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPdWdlNXZrZExNbXFCaktwQ2dtZGtsR2dvVmpDOE9HcjhSZjNrNmZaSXFFcm1Id29sT2d5ZzNlQ202bloyRnlUbWV5VlNNQXhWWHU5OUpfNGg4dENqeXVHTW1zM0tNb0hUNmFXMkNOSWY1TjhJZ1FqZlpBQXJUXzNvd21MUDZ2VkMzZ0tn?oc=5",
+     "source": "Beinsure",
+     "time": "2026-12-25T22:43:16+00:00",
+     "summary": "NHG Health cyberattack: Healthcare group discloses data breach affecting 1.1 mn people Beinsure",
+     "flag": "critical"
+    },
+    {
+     "title": "KFC Japan discloses data breach potentially affecting 17.45 mn users",
+     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNMTJkck5TRnZGdmZQdUh3Qy0zWlFTMU5pYXJLSE5JdmJZbWE5R04zU0VuUGtMZ2dVaXRjUGF4UWJ5ZnhCZF9Kd0t6b1EtRDhyNmJZVnpOWTk4VUZvNXFBY190SFVxT1pRN2hkMFdJUHQ2TVFCZ3VSLTN6Y043N25qVXZra2VsTkFvVlZjTk9WMnFDblA5bkFqaG1oWQ?oc=5",
+     "source": "Beinsure",
+     "time": "2026-12-25T22:38:16+00:00",
+     "summary": "KFC Japan discloses data breach potentially affecting 17.45 mn users Beinsure",
+     "flag": "critical"
+    },
+    {
+     "title": "INTERPOL-Led Cyber Fraud Operation Seizes $142 Million, Identifies 5,760 Suspects",
+     "url": "https://thehackernews.com/2026/12/interpol-led-cyber-fraud-operation.html",
+     "source": "The Hacker News",
+     "time": "2026-12-25T22:10:54+00:00",
+     "summary": "A global law enforcement operation has led to the identification of 5,760 suspects and the seizure of about $142 million in assets as part of ongoing efforts to tackle cyber-enabled financial crime. The five-month-long effort, dubbed Operation HAECHI-VII,…",
+     "flag": null
+    },
+    {
+     "title": "Ransomware group claims responsibility for Omaha cyberattack, demands payment deadline",
+     "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQeWRBa0thSWpCN2NId1BkRUdJUk5YSEllUWUxbWR1RU14M253RWk1SnkyWVd3VzJyTktSVUU0RndjWXNETmltLVFqWkxXWWk1VjlEVWJQaGFDSWtnME0yRk9TeFY4N2cxMXJ5WEJpRXBCUDNSRy1rSzJHckJ5VzRLaWxwSVJCd3c1YUY5Vl9EMlFSRnRMMm1RWkVvR1poX0hEZzlRZHQzR21nUXVoNi1YN1U5QnJBekVHZ1l2RHA4YmNlZw?oc=5",
+     "source": "KMTV 3 News Now",
+     "time": "2026-12-25T21:57:02+00:00",
+     "summary": "Ransomware group claims responsibility for Omaha cyberattack, demands payment deadline KMTV 3 News Now",
+     "flag": "critical"
+    },
+    {
+     "title": "Data Breach Confirmed at Online Stores McDrogerie and Benu.ch",
+     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQeXF0TkkwbF9lR01aU3hKYk9yWmhCaHpFRG5oVHdnNDlVNHp5M3BramtyT0ItR2x0WEhKWmlkOXVTTzYtR0tLT25oVDliV3gwbWdLREUyNkw1TTNLdm5uWHVOMk9OLTJfcHNNYThiUWNQNF9fSFR2NVN5TE80TGhTVnJHWW9HTTI1RGtWQnNHdlhjWXIydE9HMjdQTFNJdV9UeUhiejZR?oc=5",
+     "source": "blue News",
+     "time": "2026-12-25T21:34:00+00:00",
+     "summary": "Data Breach Confirmed at Online Stores McDrogerie and Benu.ch blue News",
+     "flag": "critical"
+    },
+    {
+     "title": "Fujicco Breach Exposes 2.43 Million Mail-Order Records",
+     "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9odk9tQzREOWNVdTNSUWtsV3dfMTV0cHprVEo0WksxeUxicnRPZUZFRTViMFlidTdfTkIxR3ktb05sVWhvNnRWT0c0bl9iVUQya1ZzMnpFNGYzbF8x?oc=5",
+     "source": "Gridinsoft",
+     "time": "2026-12-25T19:00:01+00:00",
+     "summary": "Fujicco Breach Exposes 2.43 Million Mail-Order Records Gridinsoft",
+     "flag": null
+    },
+    {
+     "title": "Singapore health data breach hits 1.1 million people through an online survey app",
+     "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNQ3FmR2xxb21EaHFUNTNGN3lQNFVuUnBVWkhXckZIMnNxb2FXVWp6WXNTTmY1aXFMRU1RbHp5RFVfRXkxOVo5ekpQWXNKN3R5N1Qxa3BRb0xPWExOZE96RGhIZ3RNVk0yMUpRNjhibzhlY2RZT0R6VlYxVC1qcDU0RmFR?oc=5",
+     "source": "Pasquale Pillitteri",
+     "time": "2026-12-25T18:54:33+00:00",
+     "summary": "Singapore health data breach hits 1.1 million people through an online survey app Pasquale Pillitteri",
+     "flag": "critical"
+    },
+    {
+     "title": "How Healthcare CISOs Are Keeping Caregivers Online and Patients Safe",
+     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQcndCMEszMTVzMEpzeXVMbU9JdXRjQm1CY0g0Wl8wdHc4anZVdVhHMFlwb1NQb2o3YmJJTU1xOG5MYjNKQzlxa3V3RWk5UzlTOVVmSFFNRGdQTWtWa054M1FjTXZnUWlWYUhaTjBwTDZtV2JoZ0N2dGgyWTV0b1VBZk51dW5VblZEckJMc0s1X1hGSjMxZDUzX0RWbnFOTGVtREtkeXhvOTRFUDAz?oc=5",
+     "source": "Cybersecurity Insiders",
+     "time": "2026-12-25T18:36:01+00:00",
+     "summary": "How Healthcare CISOs Are Keeping Caregivers Online and Patients Safe Cybersecurity Insiders",
+     "flag": null
+    },
+    {
+     "title": "Attacker Abuses University’s Firewall in WordPress Campaign That Scanned Over 351,000 Sites",
+     "url": "https://thehackernews.com/2026/12/attacker-abuses-universitys-firewall-in.html",
+     "source": "The Hacker News",
+     "time": "2026-12-25T18:28:52+00:00",
+     "summary": "Cybersecurity researchers have disclosed details of a large-scale campaign in which a threat actor used a firewall belonging to an Indonesian university's network as attack infrastructure to target WordPress websites. \"The addresses 103.69.197[.]43 and…",
+     "flag": null
+    },
     {
      "title": "Nexi Confirms Data Breach Involving Payment Card Details and Some CVVs",
      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPQ0lESzNpbHQ5bndDeGgxYi1IdWNNVFp3em0wU2xUUl93dG5RaFJtWmhkcFNJYmRVRDdZYkkyWlNkcnFyY3Z2cWFzMm52TE5iNDRxTHBuaWpyOHlkTnBSUjlvbVZLaHd2c3E1Y0N6dEdiWlZiMHg0NmRMWG53aHZYT01GZzh1QXZMbzJoeFZOSFl6SDRqX1AzRnpUbEYzWTQ2X2l4Z0owZnRDLUd0ejcwQjh3YWNlYUozeHhaOElTTdIBxAFBVV95cUxQSmIxWXptZzN6UzZUS08tc2N0cWF5RlphOUJOdVhaQ1hvTGpkT3F2OWREMWEwTWhLWHl4aEVmY1BrdGJZcy1zRWRVMl9fTE5Od0hTdml4ZjhIbVpsRF8tUml3bTVUSGpVYjVZM3VWd1FwRm1fNmhOakdqSEJjdnZiUGpQczVnRF9Fb3Z1NDRETk13aEUxQjE0b0ZqaFVKWU42MGZBbVlubEo4RDBWaTlFcUxpNlUzdlZTU1R6YW9GbUxNZS1v?oc=5",
@@ -344,14 +440,6 @@
      "time": "2026-12-25T17:19:21+00:00",
      "summary": "Attackers exploited a bug in Coinbase's deposit processing today to steal the cryptocurrency exchange's own money, the company said. It called the loss \"a small amount\" of corporate cash and said the bug has been patched, that there was no access to its…",
      "flag": null
-    },
-    {
-     "title": "Ransomware group takes credit for cyberattack on Omaha city, county systems",
-     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNRWJiSE0ybXVrd3IxRzQ4SGhYX280eUVtN2hmR2Y2dVB3TjlkTm5aVVhWQkVzYzdtLVFfY25SY1ZSVjRCRE05a2RRbWs0d09ONDk3ZzVsdEhETG92S2ZDWW9XcEp1ZlBwQmFPcXdZZTFRa2x5NTdFS1lqODJMMFJGNzlKOHktRnRYbndXWVQzME5QVW1JcGN4d3lZUlB2UQ?oc=5",
-     "source": "Omaha World-Herald",
-     "time": "2026-12-25T16:47:23+00:00",
-     "summary": "Ransomware group takes credit for cyberattack on Omaha city, county systems Omaha World-Herald",
-     "flag": "critical"
     },
     {
      "title": "Rajasthan shuts over 100 govt websites amid suspected ransomware attack",
@@ -375,6 +463,14 @@
      "source": "The Hacker News",
      "time": "2026-12-25T15:53:47+00:00",
      "summary": "Adminer has released version 6.3.4 to close a critical flaw that allowed a visitor without an account to run code on the web server via the login page. The attack goes through the database management tool's PostgreSQL connection code. Its maintainer rates…",
+     "flag": "critical"
+    },
+    {
+     "title": "Steamhouse India Identifies And Deals With Attempted Data Breach",
+     "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPdEk2dzMyWndjSERSV09OVEJJaTdfcnhjc3ZoTjhSZUVVYWpZS2NCSUVDblJGcWdiOS1JdjhuSEotRHlxU1JaNmRCLUZsVnRfZjBzN0xaOFFhOWxkY2VmV1EzdXBTdDhUbDhZcUxaUDVhcTdwamhqUWw1S0pOTTRRdFVuVzNxUnMxTXNZY3lhUGZhczM2NXl0ZkV6ekd5U3h3UVJiajdFeDV6SFJNQVhEdFVfbWhMQllvbDdoQXlOQmlwaFZXNHo1RjQ5RkduSEU?oc=5",
+     "source": "TradingView",
+     "time": "2026-12-25T15:23:03+00:00",
+     "summary": "Steamhouse India Identifies And Deals With Attempted Data Breach TradingView",
      "flag": "critical"
     },
     {
@@ -405,9 +501,17 @@
      "title": "Hacker Group \"Kn0tt\" Allegedly Claims 1.3 TB Stolen From City of Alamogordo, Taunts City's LifeLock Deal",
      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOdm1DYnMxTjJWUkNTSk5mSFBfaTJzMi1OTktPdF8wVENKdlB4SmliNGZYekNXQjZ3V243LUFzajdRVnl4NGR3ZG9xMV9LelEySnVMYm9iSDdLdGhmcENkalFDR1VvYzFqNFl5UXBUWTh6QkFrdWpXVEhvd1pVaVpHeFN6NEhZOUVoQ19IMHZZUTNaMXZCOUd4YmdOX0lNNC1kVTY0bS1XZzNvM2RmS2Fsd0VtU2FqeUNTSW9XTThrNVdGRkRNc2Y1NDFfeDNPV0dNY2xJ?oc=5",
      "source": "2nd Life Media Alamogordo Town News",
-     "time": "2026-12-25T14:36:33+00:00",
+     "time": "2026-12-25T14:43:34+00:00",
      "summary": "Hacker Group \"Kn0tt\" Allegedly Claims 1.3 TB Stolen From City of Alamogordo, Taunts City's LifeLock Deal 2nd Life Media Alamogordo Town News",
      "flag": null
+    },
+    {
+     "title": "Some Kansans go without unemployment payments ahead of holidays as state recovers from data breach",
+     "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNRWpTWUxVR0JTd0xldlFub21rQ1BURm04RndwdTg1STBPTzQ2cnFsak5JZUJVZzFMYlh0bGpKNS1md2htR2NnLXVTWXB5UHpHS2FKRm5zNUdNaUFXOUdYYXhIWERydmVWN3pxazN0SVQ3WGFpdEZsMXh5T2ppX2Z5SFMxai1JeTlxVTVQdzN5SXFrd1QwRUQ2Z2p2YUZFWkpQUl96OWRZcHdlUHM4WHItbkFiMERVM1RMaHQ2TVJCYkhGZw?oc=5",
+     "source": "Kiowa County Press",
+     "time": "2026-12-25T14:40:08+00:00",
+     "summary": "Some Kansans go without unemployment payments ahead of holidays as state recovers from data breach Kiowa County Press",
+     "flag": "critical"
     },
     {
      "title": "KFC Japan Data Breach Could Impact 17.45 Million App Users",
@@ -421,7 +525,7 @@
      "title": "Erie Insurance discloses data breach",
      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1fdXVfblRWN2R2T2J0RFNDaWhzQUVMd21aQUw5RGUzdmhQTGZEVklScVd2UlBRTElJRUI1eGRzRWhWRDNMNWJCeENMRkNrbmRNb1cyZWRneF9uMGFWS1d2ajk0bGFhYXJpc0Vv?oc=5",
      "source": "Coverager",
-     "time": "2026-12-25T14:24:50+00:00",
+     "time": "2026-12-25T14:25:16+00:00",
      "summary": "Erie Insurance discloses data breach Coverager",
      "flag": "critical"
     },
@@ -474,6 +578,14 @@
      "flag": "critical"
     },
     {
+     "title": "Ransomware group takes credit for cyberattack on Omaha city, county systems",
+     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNRWJiSE0ybXVrd3IxRzQ4SGhYX280eUVtN2hmR2Y2dVB3TjlkTm5aVVhWQkVzYzdtLVFfY25SY1ZSVjRCRE05a2RRbWs0d09ONDk3ZzVsdEhETG92S2ZDWW9XcEp1ZlBwQmFPcXdZZTFRa2x5NTdFS1lqODJMMFJGNzlKOHktRnRYbndXWVQzME5QVW1JcGN4d3lZUlB2UQ?oc=5",
+     "source": "Omaha World-Herald",
+     "time": "2026-12-25T13:00:00+00:00",
+     "summary": "Ransomware group takes credit for cyberattack on Omaha city, county systems Omaha World-Herald",
+     "flag": "critical"
+    },
+    {
      "title": "KFC Japan Data Breach Exposes Potentially Stolen Customer Details and Prepaid Card PINs",
      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE0tQ3R3Nmh1UmxUdzM0ajdJQ3VlNGM1YVIyYVlsajk2LWlFcEdzQWl1SFRsbkQxbUIzaEJucXJNUU9sQXRNdUV1Z0F4WGluY2pacF82b250SnlidkJQWl9iOXRB0gFnQVVfeXFMT1luMXlOcDJOeldBRTJZSGQ2a1lzekM0RUZ6aDhTNWpaVW1WSDhVcmx2U21tT09rZUdvVXp6a0ZOa1RJd2pVQVFicHlhNXY1SWt2SWs3UmtCM2ljUHAtU0hRMTRJejVoOA?oc=5",
      "source": "CyberSecurityNews",
@@ -514,11 +626,11 @@
      "flag": "critical"
     },
     {
-     "title": "PaperCut NG/MF Zero-Days Hit by AI-Generated Attacks",
-     "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE91STJuc2cxenZ2d3F4aFo4aE1mRlNXZ2pHckVpRWh4b0JZd0Vjb05Ib09UQU53Q2JONEtBaXR6TTEyWGU1M1lFQm5QQ1dNUm52ekdWdlhxM0hqUHpQc29BeGxlMVQ3QWZXcU5xLWJJNlJtQjFWSjU0ZjRR?oc=5",
-     "source": "SOCRadar",
-     "time": "2026-12-25T11:41:35+00:00",
-     "summary": "PaperCut NG/MF Zero-Days Hit by AI-Generated Attacks SOCRadar",
+     "title": "Naver Cloud Reports Data Breach, Public Client Emails and Contacts Exposed",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFAzSzFmRlM0d0xfbVdobDFtdlZZVFRRVVpxNW9vSlFrMzJIUHVCcWg0dEszdzBSS0Z2SmRHaDhvQWhCUmFpR1hjeklwQzEzYjJfTXhvRVdiem8tNTQ?oc=5",
+     "source": "Aju Press",
+     "time": "2026-12-25T11:40:00+00:00",
+     "summary": "Naver Cloud Reports Data Breach, Public Client Emails and Contacts Exposed Aju Press",
      "flag": "critical"
     },
     {
@@ -536,124 +648,76 @@
      "time": "2026-12-25T10:46:51+00:00",
      "summary": "Singapore Health Data Breach: Intruder Accessed 1.1 Million People’s Details Tech Times",
      "flag": "critical"
-    },
-    {
-     "title": "Data breach hits 31,000 Swiss railway customers",
-     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOT0d6dWV2Ty1ZUFJ6emVBOG14WFg2Y2RZV1JDWXlTRXhvWW90NFZzXzZoa1Q0LVRHUW1QT0JNR2pOMDZpY0UwdDlPQ0FJVHpqRHpQZzJvY0hoUlFWRktwNWFjUl9BT09XNGVHRVJUeW1FVHBlbUNVRWxzU0pDd3FqeTJtaWdqcFJPUE1KYktTNjM2SEFZMDJEVmthcHlEQTAy?oc=5",
-     "source": "SWI swissinfo.ch",
-     "time": "2026-12-25T10:25:18+00:00",
-     "summary": "Data breach hits 31,000 Swiss railway customers SWI swissinfo.ch",
-     "flag": "critical"
-    },
-    {
-     "title": "ZeroTier confirms data breach, urges users to recreate their networks",
-     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1wc2RBcWdiVmZ2MnJMdTJIZ1Q5amVTUkNtTmhFY3VFZE1lYkh6bHJKNnBidzVoUld2UVBmRmNER0llTzhET08wNk5WUlNJQ0otMkdtckpDR25mUEFubVlOTEpOZnN1Qk8zdWRscm4wdEE?oc=5",
-     "source": "CyberInsider",
-     "time": "2026-12-25T10:21:25+00:00",
-     "summary": "ZeroTier confirms data breach, urges users to recreate their networks CyberInsider",
-     "flag": "critical"
-    },
-    {
-     "title": "Köfteci Yusuf data breach · Jan 27, 2026",
-     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE95WTl0UklxbkpkdWQwV01xWWFOYnZ3UHNjU0txdWxxWFZoTHdJckRDZ0RpSVYzNzJGSWZzZzZuMVJLMElOd3NGQXJwYks5Z1hJVUU1YTRnaGpqcThiSE1zTkZVaUJWZkNkV2FN?oc=5",
-     "source": "Hacked.com",
-     "time": "2026-12-25T10:03:09+00:00",
-     "summary": "Köfteci Yusuf data breach · Jan 27, 2026 Hacked.com",
-     "flag": "critical"
-    },
-    {
-     "title": "Lazarus Deploys Rewritten BLINDINGCAN With Tools to Decrypt Chrome and Edge Passwords",
-     "url": "https://thehackernews.com/2026/12/lazarus-deploys-rewritten-blindingcan.html",
-     "source": "The Hacker News",
-     "time": "2026-12-25T10:01:01+00:00",
-     "summary": "Cybersecurity researchers have identified a new generation of a backdoor called BLINDINGCAN that has been put to use by the North Korea-linked Lazarus Group (aka Hidden Cobra), targeting a machine in Japan in November 2026. \"It keeps the command set and…",
-     "flag": null
-    },
-    {
-     "title": "AI use suspected in South Korean customs data breach affecting 860,000",
-     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5tTWV6U2FycTE5Rmd3Mnd4eDJxUTNnR2FUY0owLTNxWFJxLVVtV0xZUFoyV3NFbDN6cW9WLXYzM1dxZU0wb1FTclpRRUV5RnVXcnZLOXlSLWROYVpSd3FN?oc=5",
-     "source": "Nation Thailand",
-     "time": "2026-12-25T09:32:00+00:00",
-     "summary": "AI use suspected in South Korean customs data breach affecting 860,000 Nation Thailand",
-     "flag": "critical"
-    },
-    {
-     "title": "KFC Japan warns of possible data breach affecting up to 17 million app members",
-     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPOE53eC1tWVFZVlV1ejZiNjVKQ18wRzZEeHcycVJUSWtZNXdPbFE3dGNLY0R0V3locDlqY1ZuSHl0SHl6c014X2NIcDdINlJfVWZvTW01TjB0LXdNMFVzYlhJZ045aEI2aUc0c052dHVqdlQ3RzI3c01namV2VG5ldWtERldjOUtNdElYMEF5MC1nZw?oc=5",
-     "source": "Pasquale Pillitteri",
-     "time": "2026-12-25T09:25:02+00:00",
-     "summary": "KFC Japan warns of possible data breach affecting up to 17 million app members Pasquale Pillitteri",
-     "flag": "critical"
-    },
-    {
-     "title": "Researcher Finds 3 wolfSSL Client Certificate Bypasses, All Patched With No CVEs to Track",
-     "url": "https://thehackernews.com/2026/12/researcher-finds-3-wolfssl-client.html",
-     "source": "The Hacker News",
-     "time": "2026-12-25T09:15:38+00:00",
-     "summary": "An nginx server that rejected a client's certificate accepted the same client's next request, because the failed first attempt had changed which certificate authorities the server trusted. The result, disclosed this week by security researcher Abhinav…",
-     "flag": null
-    },
-    {
-     "title": "Korea Customs Service Data Breach: 860,000 at Risk",
-     "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNVnVsSVJ5MnpUQUI0U3ZubzVXUDRJRHJGRHdYWEM0QzhjejRoVzdkX3d4OFNzZEd1V2NDbUQ1MUViclhwQ2gyVFdZWVpBT3VrWlN4VTBXLXFaLVhwZG4tRTJrRlE4VHB4OElsQmVVald3X2ZUY0VkbkZsZnRhbEdVcTFRX1E?oc=5",
-     "source": "shattered.io",
-     "time": "2026-12-25T08:23:34+00:00",
-     "summary": "Korea Customs Service Data Breach: 860,000 at Risk shattered.io",
-     "flag": "critical"
-    },
-    {
-     "title": "South Korea's customs agency reports AI-linked data breach, 860,000 travellers potentially affected",
-     "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPNHFmWGVsZVZpZHdwTGhEUnJ5bjRJbERzRS1iekJlVG1WWTVQQlZPTlVIZkNSN0hPWU9rYTRmcXNkNzBqREhWUExtbm9MSVQ1YVIzNzB3cDRWQXlsb25Vd2RLZEY3QjEyeldrdk9VRm9GVXltVm5oOE1LUW9ubkYxX1MyZnhLS1MzWDNnOFVKZ3J0U1RmSlQwUm1LRGhhX1Q3MEV2dTR5Z21jRGVFZy02UVQyd3ZNM2pBWjFrMDUzLV8tZW9WZU03RmFRUGlpNTJzTXlibkgzcUNKSlBVY0JYRnNfdmRsdS1NRDJOODNwZDh1RC1FekHSAfsBQVVfeXFMUFFpeTdFQ0xzU2g0UVlqVlZZc2tURDNEX0x0Z2JIYzV2akY1c3pBc0ZybTNZTU56aUR5SHdmVDEtSDRKZFcyZ3BmZGtNbkk0UTRObmlWWXVPQzRLN29NQWQza2UxVmRycW02Z2sybWdyXzZ3dnN3enJwN0dPdDVReVVSTnFPUUl3NnMzdFQxZ0FQaWJ3T05VMFBkeF83Vl96WFpqc3JKMmlkNlVSX3RLYS1UOVkzT3Axa1RJMU1VNGdsMjdJUmNZbWJFNk1oc2g0UnhVVVlQQ3R5TWxjSEdPSEZqZmktZFkxaDl6NXJwQkVKNXR6akZkdVR1Skk?oc=5",
-     "source": "Livemint",
-     "time": "2026-12-25T07:52:59+00:00",
-     "summary": "South Korea's customs agency reports AI-linked data breach, 860,000 travellers potentially affected Livemint",
-     "flag": "critical"
-    },
-    {
-     "title": "Apple issues emergency update to guard iPhone users from 'extremely sophisticated attack'",
-     "url": "https://news.google.com/rss/articles/CBMi-wJBVV95cUxPSFZVT0JwcGt2dXlrcXIzblhGeDFfb3FLaUI3ZVo1bzFjX1VkT3I4R3ZFQURfVEc4cHRhZHFMZlVsZ0pBZXQxMHZQeElhSlJkTEtXZlNtWkluNlBRQzJIQ3l3NE1zcjdJaUY3SkhkdmloRVJqeFVid0c2NzRGV0p2eVFpcDRqNzVvTC1YY1FNMHI3cVQyaG43Wmh5TGhzSUVMRFhPNjBUbDhrYXlTbW1YeFVfbUV4T0h4ZlEybml4R2hLWC1yRGhQSE1yb0dRRm9YZ2UwSVVCeWxmbHVDMmhYTHN1NHRqNXd4OTBJSTNNU3BFY3Fnb1pYZWo4dEg5ZXVCcU5lWHJ1UkZkaHU1Z0d2ZEtfTW9XZXNZWFg4ZkNiSVQ3U1NCc3MyaEtnTjBMV3pSQ2MwcnlqTGhFSzdvN0tlQjB2ekxVUzFpYVhuMmV3WW5fRWNmZkZ0Z1VHeDZPQWd1d3ZSLXczUXNodWhoaEJnbG1OUDM4TEZ6Nk5Z?oc=5",
-     "source": "WKRC",
-     "time": "2026-12-25T07:45:34+00:00",
-     "summary": "Apple issues emergency update to guard iPhone users from 'extremely sophisticated attack' WKRC",
-     "flag": null
-    },
-    {
-     "title": "Korea Customs Service data breach — 860,000 Traveller Info Leaked",
-     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1nRFMwOWJrY2lKUFlhb2wtNXp2c3NReFY1X1E0Q2JtS2hwNnl0VHZVdHhFUW1jM3QyVm54YTMxaDllaC1iNGdfU2JxeFcwdGJEZzNsMUR4aXl5S1ZGN0U1UzhBVUctSHktZm5rVg?oc=5",
-     "source": "The Korea Daily",
-     "time": "2026-12-25T07:41:55+00:00",
-     "summary": "Korea Customs Service data breach — 860,000 Traveller Info Leaked The Korea Daily",
-     "flag": "critical"
-    },
-    {
-     "title": "Ukrainian suspect extradited to South Korea over ransomware attacks on universities, companies",
-     "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE01aThPT2pfSkxBc0VOVGJ6eEVfNE5SVVdfOEFvMXRxR2pYcTZRby1tYVY4WlpUdVVtTDNIU29ZRXdxa1M1NUgzTTd0UVNpeS1rZEV4Q1Nzaw?oc=5",
-     "source": "The Korea Herald",
-     "time": "2026-12-25T07:26:28+00:00",
-     "summary": "Ukrainian suspect extradited to South Korea over ransomware attacks on universities, companies The Korea Herald",
-     "flag": "critical"
-    },
-    {
-     "title": "Frequently asked questions about PaperCut NG/MF zero-day vulnerabilities",
-     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPVE5fSkdGYk5hdngxbm1DeDFjZmdfbjY4cXN1dldFVU5ncG1kcFRKZUJjbjZ4azFlWXFrbG5qOXNCQU1wQmhPRkhXUGR4WVNkaGdacHg1VjhmeVdyMi1VVzVIeFN5d0xkN0M3eFdLMGkzSUM1cTAtNDRHa3I4VG0tU2tjdXdOZW40WTdMZVFpcU9PX2JqSG9TQzVXanJGS2p3dS15MzZNTUJnaTBRNG9qVg?oc=5",
-     "source": "Security Boulevard",
-     "time": "2026-12-25T07:22:32+00:00",
-     "summary": "Frequently asked questions about PaperCut NG/MF zero-day vulnerabilities Security Boulevard",
-     "flag": "critical"
-    },
-    {
-     "title": "J. Front Retailing Confirms Data Breach at Subsidiary PARCO",
-     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQVXMzRk4yRGNXM0dNS1ItbE1TaWdwcl9WSkZBWnlWTVhmTEpCRzFvNkNqRzJSeEhPOVRCQURXbnVxN1puTkFwZUFoRnFnQWdzbTBKVE44SWFFUkk1SW1jV0Fld3Q1RmxwbjB1dnVYZHcya0hpaTdKc3pLVXNNUlUwTC1TMDVxVHRfQnZyLTBxcHhBNlktU1VKeXdlRGVhWHBWVzdwelY5WFR4X3plcXBIRg?oc=5",
-     "source": "www.marketscreener.com",
-     "time": "2026-12-25T07:16:11+00:00",
-     "summary": "J. Front Retailing Confirms Data Breach at Subsidiary PARCO www.marketscreener.com",
-     "flag": "critical"
     }
    ]
   },
   "jobs": {
    "label": "Jobs & Hiring",
    "items": [
+    {
+     "title": "AI push, muted hiring and GCC growth define IT landscape in 2026",
+     "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOMWptam5IQkNJVDk3bnE3U3dZVkdvODNhU3owcGp4cC1qNEZlZmdJRVdISUVUZjVxcGd2UEZkaDUxd2kteVQtOWRCc0NqSjhhUm16cjBFN0pWb3NrV2d0dkt0aHdIanRaQjZJLWNEc1VPTDhiUFdicGFYaFFJRUdwaloxR3lTOW9nM0ZMejh6cENkVURibUg2OFA1VjlsWFVnaDl3cGNCcmp6MzNRSmcwUXBwWVlWY0ZaWXJMX2pYMFN4WXkxODhjaFVR0gHQAUFVX3lxTE5lMUpfRENmdXZFekc4bkpTdU9wU1ptMHNLbDJaVmU5dlBKVEpZZjJQOEEzMjNOOTBHM2E5LUI2V01hdzFxdTlJcUFfamFaSUk4NkVaMi15dGxTTWk1Q1hzV0ZjbDNlVFh4R2Vlc3RtNGNtTTFQVFVLTmVUTlJRbER4TUJXSktDS0UxOF9idzQ5dlY4OGtqUjNONEtNcERkQW1oaGw1RURZWk5CM3Zvd1ZNWVprNl95VmRBWVRyQmlTOV9jd0F6Sk5ORGJBSmlUZnE?oc=5",
+     "source": "The Hindu",
+     "time": "2026-12-26T00:31:00+00:00",
+     "summary": "AI push, muted hiring and GCC growth define IT landscape in 2026 The Hindu",
+     "flag": null
+    },
+    {
+     "title": "14,000 Indian Techies Return From US As H-1B Visa Rules And Layoffs Raise Concerns",
+     "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOQ2ZaR3hKeVIwRVpGYXM0WUZqOHNrcVdRM2g3V2x1dGhTZUJselRxUTM2TEtTRmJ4NEQ2Wm9sbmRYSFlQZkdzeHJINUw2MjEtanpXVFVvcFNrWEtMS1RhQy1jOE56bXpNeGdFdk5qTm9XNFczZzBsQVhBU1VpUEdXXzBPaU9lQjREdmZ0MHU2MElEaVlvUkZ4WkRKT3pxS0wwWXE0azlyM3dzOFY1bGtIMENSSVNlazJFSmM5UXlBekZMdzBUR2hlcWd3Ym9LeXPSAdQBQVVfeXFMT09hM2NYaFp4dTFIb1FvaTVuZTRtdFNpWU42dmZUUkJzcy1XRl95UGdTVjN2U0YwZEl6Y2JQU1JoREVtR0RWdWdNdlhMb3VGNWQ5akQ5ZHVhaEV5Zk03UVpOZERULTF2bHZNSXRxYmNzTnFUZllFR2pBMEhTcVFXU1l0Y1VjZ1U5ck9Dd0tkNWl0M0djeUpxbEdMVGluLXlfUGZrNk1KdVgxNWRVM2xFWjJXMWx6REVRa1BHamRUcE15QVBqQ2lobFlwalNJTzJTTzJhbDc?oc=5",
+     "source": "Times Now",
+     "time": "2026-12-25T23:32:19+00:00",
+     "summary": "14,000 Indian Techies Return From US As H-1B Visa Rules And Layoffs Raise Concerns Times Now",
+     "flag": null
+    },
+    {
+     "title": "Study finds tech companies hiring 40 per cent fewer junior engineers after GitHub Copilot adoption",
+     "url": "https://news.google.com/rss/articles/CBMilAJBVV95cUxOQWdRQndIdENVY0p2amlMZVJrUmRSQzduVXhLWWthdzU1YlNvLXZUeWZzVHpiT1llQXV2N19JdEduNC1kczl1LUNVLVA5ZWpKT3p3djZNTzR3SW11czI0V1BTNUM3NnE3UU9Hb2trRmRfUDNNZmRVVmFrQ1VKRS1fTm9MZ202WjhOeF9qZjU5ZnNycDhRMWpkZ29aV0FQVzl3OGxqTnBxazlmUXBLTXdGUUV2cDZjZXQtWHo5ckVUZGJFSGJNeVpRVnVUYTFMbVdkUnY2Snh2N0VGaGduMzFPTi1RYWdBNk9SVEFHamlsZGh4VnZSaU1vd2VLdFBUeVJnRjMyU0s4OTJ2N3pMTFN5c2lMVzTSAeQBQVVfeXFMT3FYV1ExT0JsQVBic1JDYkc4SHRtcl9CVG1LQVE1WF82c3FjYTRJZ1paRXJTeHlqLV9iTm5JeG9URU5jSmpNTnZyMzhaQ3JCRy0zYXZMRG9Ob2JoNTNHOTBSZ2ROZDFxaUJvMld5cDRNRW1ZTHJZeVVjVjE5OTBqMTk4RDBVaVNCNGhETGJEUV9KZHgxb1htSl9VbmtsOWxHaElQaFpuY3FIZmM4bi1mNVNSZU95aC01Nm5BRDVHa3E5RzZBNk5qY1hwWkw4NEJmLWZrUFkybGlEQ2JRd2pYc0NlV2Nq?oc=5",
+     "source": "TechGig",
+     "time": "2026-12-25T23:20:58+00:00",
+     "summary": "Study finds tech companies hiring 40 per cent fewer junior engineers after GitHub Copilot adoption TechGig",
+     "flag": null
+    },
+    {
+     "title": "Geetika Bhagat Appointed as Functional Head – Leadership Hiring at Trident Group",
+     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNcDVLdGtGT1hZTEZENk1jZk85NFFaWThWZXF1WW1MZkk0c2d3amhoNEYyU0FGTmZXeGdGdnVQMnRESTJXcGJhcjMyN09EYXc1RWZRWUk0ekNuQzcyZ1diTWVfeWl5M0FNT0t5TU92Nk9WdFR4LXZBeFc5SE8zS1YxWFloTGZTUEJiM1pLbmoyTzM0RTRJZUstNVc5MmMtVEU?oc=5",
+     "source": "hrtoday.in",
+     "time": "2026-12-25T22:21:25+00:00",
+     "summary": "Geetika Bhagat Appointed as Functional Head – Leadership Hiring at Trident Group hrtoday.in",
+     "flag": null
+    },
+    {
+     "title": "UPS Layoffs: 94 in a California Notice vs 30,000 Planned",
+     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQdUpFakM5OEZFUndMM3FFNEkyLXZRbENENUJuX0F0d2dSeGdfQldrbkQxZWZnbDZlT3BUZi04X2tXYmVMNURSOGVpVE1MQktHQkJ4Mmxfc2tDR1UxR0NDZ0tyZkVBeUhhT0NUS3VieVFKRFVEbGttLTNGSW1NaWR4dVJhM0Z3QmkyZy1CbTZDdlptaHM?oc=5",
+     "source": "FourWeekMBA",
+     "time": "2026-12-25T21:50:30+00:00",
+     "summary": "UPS Layoffs: 94 in a California Notice vs 30,000 Planned FourWeekMBA",
+     "flag": null
+    },
+    {
+     "title": "Why Amazon, Microsoft and Meta workers are reluctant to take time off this holiday season",
+     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNSXVfVDhRQmZUSmNqcWF2dEFYQVZwdkJseUhpRmcydEdEWWxhMGZmR1drd2w3eUpIS2JvWVY3alpUalp4V2RHc1d0OVdRMGdmTjVxa2xwUHJJRFZ1emprUUxhaGd2dlVqR09jQU9GZG51TDJCTnhyQ2phNUxrTklrdUdfOWJTdXVvVU0xOEFOZjZFdmRLd092NTF0UQ?oc=5",
+     "source": "The American Bazaar",
+     "time": "2026-12-25T20:07:53+00:00",
+     "summary": "Why Amazon, Microsoft and Meta workers are reluctant to take time off this holiday season The American Bazaar",
+     "flag": null
+    },
+    {
+     "title": "Rewind 2026: Why some banks are hiring while others turn to AI",
+     "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOX1N3QlZVd0VDa0tjNzd2VUF6MElwZEt5dHl1NGk3ZU1vdzNSUDNVZ1pUdkdnN3ZOMzFlbWkxSjBya3U5SjhsS2VROGZqSDRiQ0R0Ql9yUmlPcm5ydVMzZDFHajJsWjNEX2oxTjdoWWx2ZGh4THg3UjJPRjFmdWVHTFRtRUNRMTdUYkFJX1pHcnFpZ2ZlZEc2eE5nMDRxVGVyWEdUd0Nsb281N0x2U2Z4Rk54TEFsWXJIU29pZW9wZXM?oc=5",
+     "source": "ETHRWorld",
+     "time": "2026-12-25T18:25:34+00:00",
+     "summary": "Rewind 2026: Why some banks are hiring while others turn to AI ETHRWorld",
+     "flag": null
+    },
+    {
+     "title": "Can Donald Trump’s offshoring review impact India’s IT jobs and GCC boom? What workers and companies need to know",
+     "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxPNUstb1JUT1NxVTFValYwN244akVINXExNGhKU1NQTWlCcGJZWGNZMEpfZ1hSODY1R1FpM1VkMEhOaU5Wb2lrbHBfVHFJdXQyZEV1aWpsUUxHNU5FUUFjcG1RTGhpUjgzLVV0RHEyRXh0YmVMMDZqRFJobUZJdExralVrVDZaRkoxQTc5dnZLNE9xWGhMYUZkcnd2WVlfTUcwU25vRG5uXzIxeWpkMDc4eE12UlhIY1dPbmswX1FIRDNFR2pwczRlNUNLNHFGY2V3TGhtZlRicmFUYy16cUp6Nm1fRS1YTlpfMk9NbkYzSEpsRnlmTXcyazNlZUHSAYICQVVfeXFMT2l4RU91TmlWQThZdDVpY2JLc1pIS05hSTh0bE04d0stV2t3al9XY3Q3d1JsZ1lIbmtEbkp0VTNBVG0zLU8ycG9JOFJzd2IzMGtqclFkTzZwVW1hemZuM0xwdkI5R2wtd2hnSlJmQmtLZFRzcWdoSm1IS2ZxVGdSR0pyanYzRkhuZFBwZWJITElXaG1fNXNlNEpJZzFpYUlQTUhUWW44RS03Zkt6Z3lKTTBpcXZFRE9ic0tpNmk4T1I2c2N3Yl80emJBTGJ0VmVneFpTS1dRXzNZVjA1d0RYSi04dUR0OHN1U1JGQmNkamFtZVBha0JzbmplaXhDTFdHeTZn?oc=5",
+     "source": "Livemint",
+     "time": "2026-12-25T17:45:54+00:00",
+     "summary": "Can Donald Trump’s offshoring review impact India’s IT jobs and GCC boom? What workers and companies need to know Livemint",
+     "flag": null
+    },
     {
      "title": "Trump Puts India’s $100 Billion GCC Engine In The Crosshairs: What’s Next For Hiring And Salaries?",
      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPYklwOFlEYjM5VnBfRlhiTXplWERfakFKTF9kVk9kRHVteUJqVjZLREh0bjJQU1RKaEZqMFRtNVJ5a25Nd1ZoLWJuSVRHck9SMVZDV1hQNEhxVWFsWTIyTjg5dnJYUGZXSHY5RkFENURzRFlDU0xnSndvSG5zNXpOVDBzci1USGJVcGItQmFVYldlbTU4dllPRUZxb3BIYlZpMFNtTk9LWE1qbUFYZ3Qxc1ZXWHBiUk82b1F5Tm9BNmtjWWRCVHlleThqdnp1ek5qYWxF?oc=5",
@@ -727,14 +791,6 @@
      "flag": null
     },
     {
-     "title": "Rewind 2026: Why some banks are hiring while others turn to AI",
-     "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOX1N3QlZVd0VDa0tjNzd2VUF6MElwZEt5dHl1NGk3ZU1vdzNSUDNVZ1pUdkdnN3ZOMzFlbWkxSjBya3U5SjhsS2VROGZqSDRiQ0R0Ql9yUmlPcm5ydVMzZDFHajJsWjNEX2oxTjdoWWx2ZGh4THg3UjJPRjFmdWVHTFRtRUNRMTdUYkFJX1pHcnFpZ2ZlZEc2eE5nMDRxVGVyWEdUd0Nsb281N0x2U2Z4Rk54TEFsWXJIU29pZW9wZXM?oc=5",
-     "source": "ETHRWorld",
-     "time": "2026-12-25T10:32:15+00:00",
-     "summary": "Rewind 2026: Why some banks are hiring while others turn to AI ETHRWorld",
-     "flag": null
-    },
-    {
      "title": "Government Has No Data On AI-Linked Job Losses In India",
      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxORXA5d2JJN3l4dG8zWnlRVkVKMU9Td0FjaDFEX01QSlpmME1yZE54Yy01SGJUeDZVQUNscjRyZDJmT2FVZzdKV1pDYnhBOFZtX1FYeWJ1UWFLQ0tPQ1l6Skc2NDhJUW9fNEc0MUswQ1I2UkdScXZhZFd6WnVjSWluWC1VNkFzUVo0UnI5M0JyZDZPS2R5NFptUnh3?oc=5",
      "source": "BW People",
@@ -780,6 +836,14 @@
      "source": "Inventiva",
      "time": "2026-12-25T07:06:33+00:00",
      "summary": "Oracle's 41,000 Potential Job Cuts, 2026 Was The Year Of Mass Layoffs. Is 2027 Going To Be Worse As AI Takes Over More Jobs? Inventiva",
+     "flag": null
+    },
+    {
+     "title": "3 interview rounds, then a Rs 36,000 demand: Inside India’s job scam racket",
+     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxORDd4OWJaMDZGdjFWUlVrTUxVN3B1dHJfUERHNGQyNW9JcWpwX1FfNE5BYkZUTEh6TTU2RUxhSXhYVUpQOEdyTkhFOTdsMGFsenM0akpUdWVqTWw1WEN5b0tSdlNLUU5pdWRBUy1lVmd3R3hCNGhscDFDSjNXTHRNTnVqeVhiYVlkUW1SSVh4NTIwT0wxNndkeFpWWFZwZ9IBpAFBVV95cUxON2tOLUwweUNSS0VLLW5sX0RuTDRvbUFIaXpwRmJKMEE5ak5BTEw3bV9sbDhiVHk3Ti1XaTlWVlFYQTVhTElibmU1ME1TeEFBNGFCZ2V0QkV1bGVBYUlKVWVkTHFURlU1SnpPejhmeml0S2tmRVJuOGl1T05KUkxYX0V1MkdSWHpaNDdWbkRoNUtkbHFZang4Y0c5OVNXZE1Vazk5Tw?oc=5",
+     "source": "The Indian Express",
+     "time": "2026-12-25T06:30:48+00:00",
+     "summary": "3 interview rounds, then a Rs 36,000 demand: Inside India’s job scam racket The Indian Express",
      "flag": null
     },
     {
@@ -895,14 +959,6 @@
      "flag": null
     },
     {
-     "title": "SPD Technology is laying off 26 employees. What is the reason and what compensation will the specialists receive?",
-     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1YLTdYeFlwU2ZtTmlnNjA1RDdJVERNcG9kU19uMVF1UXpkblhfZml2aUVnb2psM1hsOElvT0FUUmN4QWN3NS10T1otZlZFVkFRQnhXYUtNWWdyMktmMzREUm4yRDBoV0Ywa09HT1Z3?oc=5",
-     "source": "Dev.ua",
-     "time": "2026-12-24T13:48:00+00:00",
-     "summary": "SPD Technology is laying off 26 employees. What is the reason and what compensation will the specialists receive? Dev.ua",
-     "flag": null
-    },
-    {
      "title": "Oracle Layoffs: Over 41,000 Jobs At Risk As Tech Giant Plans Massive AI Data Centre Expansion",
      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPVG9ULUNyZEhJc3I2VVFOUEUxTFRwVGxMcEFzQzZIWFZNaGpwSTk2SEFuQm9OdU9MMWhPZXlpVHRjZWJ6SmFMcGFzM1loam5CdHNnNENwRmU5cEZaRGR4SmNnSm1EejA5bk9rNWlEQ2hlNXczQUUyWnlRNHhHZWhxWDNjdXhKVFVqWFBTbFlMQW53aFh1RENEdlN0bGh3dmVGM0ZDTzNnTzNud0JkQjhLZjhTcGEtQ01xQnhvN0ZScWFWMmFxbm1CTnVoQkFmc0c1SGfSAdcBQVVfeXFMUEVXY2Z5d3pFN1o4TnpLcmJkWFZHdXAxTlZwN2w5VDBUbkRIenExa3F2SnVkYW1OX2dQR3RNSW5EdFVvWksxcDNXUWNXcjBDYnlOVFJpWmhUNGR6REI5SnEzZHlKSnZwUWh4Yms5UzM1Q3VLeC1VWW90cDNtSTRLOGUzYTYzUXJQQzRWdG5ZUjk1S1A3OUxlaGxKVFFidFNfV2ZwZnYzYmYyZVB1Q055bzVPdXRhVXZYLTMtQnpOSnpiUTRfOTJLRjlxbUZrMFFqelRvbkFDdkk?oc=5",
      "source": "ABP Live English",
@@ -917,68 +973,76 @@
      "time": "2026-12-24T13:31:28+00:00",
      "summary": "India's IT workforce is getting older as fresher hiring loses ground to AI-era demand rajasthan.economictimes.indiatimes.com",
      "flag": null
-    },
-    {
-     "title": "Another Round of Tech Layoffs! Oracle Reportedly Plans 40,000 Fresh Job Cuts as AI Reshapes Workforce",
-     "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQTXdOMGVrcWdSTU5hNm9TUEFtZkw4VUZ4WXlsMWlrRUdTWFZmWnUzM3pzWXJjNklMQ2oxcnFwSlZ0bVJHbDBpTF9Sd3lzOTNraGR5RFUzRlBOV1o5ZmJzM0piN2NFUjJOVm82Yk5JNGx2dVh3c1ZJSUtFaTBQVER1MXVMT2JyaGtMN2JkVWh4ZWNleVlXaklHRGFiaEJkY0FiejR5ZnZ0cF9uZGxGNGxaYk4ybk9USnR2SzNTU0dIQk1pQWh2N0JIQUJpZENuNkNubVNja1ZB?oc=5",
-     "source": "Goodreturns",
-     "time": "2026-12-24T12:03:12+00:00",
-     "summary": "Another Round of Tech Layoffs! Oracle Reportedly Plans 40,000 Fresh Job Cuts as AI Reshapes Workforce Goodreturns",
-     "flag": null
-    },
-    {
-     "title": "Career trends in 2026: Which skills and sectors saw the strongest hiring demand? - CNBC TV18",
-     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPaWNkNDNyTnE1dUQ3UzRZVVkyNWVZQmNhci1FMXBTS2IyeVFxWUFsNVBpNzBDWHU4WDlLeExPN2FhTkdKcDY1WTdzTlBQNzgzQVowaWQ2aEpmZFQ1OXdNb3FuRUtadS1iVlE2QkNZVTNSYWR5NnhRcWRHNUlpQTFGcVVQdUw2QzBrMmZCRkhCaUlPQm5jOXNDWGxlOUxzNEhzZWE3cmlZbkFseVk0RV9Bc2wwX0RaeHJBZHZKVHlB?oc=5",
-     "source": "LinkedIn",
-     "time": "2026-12-24T11:34:51+00:00",
-     "summary": "Career trends in 2026: Which skills and sectors saw the strongest hiring demand? - CNBC TV18 LinkedIn",
-     "flag": null
-    },
-    {
-     "title": "Career trends in 2026: Which skills and sectors saw the strongest hiring demand?",
-     "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNeURVRmJnVE1ZVmY3RFpleHJjbHBfUDUtUC1GSDhNMnF5NXRsVUlIbjdUVThER3hvZ1hCbXNZdlp3VmRmcDE3SGJKQUZsVDhhSHhGNXcwRDkyUEMzQkdJNXBZU2hRV1ZxX2pXZGZ0SmJlMmRhOER0RWNKN3BUSGljMlJHaEJ0MWMtbnI0QWhkMU9qcjBrRkNjREZOSXlTUDFhcXJlR0YyZmd3UmNzak1mZl9hQ0RIanJNMG40ZGJtdWlfZk810gHKAUFVX3lxTE9CTUFlS0s3TlBjT1Rycnc4cHFQbWpDbHU3bmNITVQyWVpHeGZRNWo3U2JlZjRUbjFQTHFBZjhDQTJNX1pnY295UmZfamx2cWlpRUpxZDhUQmE5em53RnhOM1U1bHVpYThxRWxqSERqUnFIYWJ3RzlKa3JzNWFmbFNFVlFfbXVHcWRiRW92V284Yl9yZDVJNHctYjlobnlVWk1FeUZueXNPd1hETHpFcWRzalJraDV2dW1HekNsVjVGTzR4cE9vdlVMbXc?oc=5",
-     "source": "CNBC TV18",
-     "time": "2026-12-24T11:28:46+00:00",
-     "summary": "Career trends in 2026: Which skills and sectors saw the strongest hiring demand? CNBC TV18",
-     "flag": null
-    },
-    {
-     "title": "Microsoft employees who reject exit offers should prepare for layoffs, warns ex-HR VP",
-     "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPZzY0ZDc0Yl9Jb1dfZG5YaFhJQXpFd2MtS1BldjVUMlpObnI4TDJzRFRCQ0RKb2ZlQklZSHJHVFQ1UXVHWFRncVJreWdGY3l0bFprb2VyanhTMWM4cWFyN214by01SEFYeUxpWEkzRXdJUFNQdDYwdUpLUTMwNXBYLVJEV1F5a1o0WEx2VWh4MGk3c2xlcDZmcEpDVy1sWU1fUHZHdVVUOHFQMzctejVTQVhXdEpkU2x0V1lfaTFLVkhnQ28tTHpPdm54d0hwS2o1RjJkc0xVbF9MalJTdkpnbzdyYkZMd9IB6wFBVV95cUxPNlViSlE3dER4bjVzeG15R2pGb3dydFNQeDZFQUg2UENTazZ3STFrbDFiTWFQVTd5SUVhcDdZa1JEYU84V1lBclR3cGJKSFJvd1lxQ3BvT2FSYmNoeDNWcnQ3NEpRbno5MldxdGR6UTVzYW5jNmY3MGFMdmtxRGFMeVZFLXl4RG55ck0wTnp0S2VYM05EdmNOS0w5MEI0YWFpOEFhTzN4eUZsYW9xU2xrOF9HczNEN3paSl9mZEljRUdnMUNfUm5sbUktTHJIZWlCUndYN01uSWtsYjZFalp6ZTFacDJMSF9sSF9Z?oc=5",
-     "source": "India Today",
-     "time": "2026-12-24T11:28:31+00:00",
-     "summary": "Microsoft employees who reject exit offers should prepare for layoffs, warns ex-HR VP India Today",
-     "flag": null
-    },
-    {
-     "title": "Can AI Deliver for China’s Economy?",
-     "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQZjhiSndBdERadXU0M2NCaXEzLXlvVm1JeFV5eHlvakFQS2lIQVN3b2hPZ1NHZGxCMTZMYkJfZWE5QXVKdGpZQ1JkekRxMVFhbllKNGQ1ZU9sUGZCZTNVUllxdG4yX0tPNmh6UFdJNURtWm1BZmtTa0gzZ0NlVDVwblJpMkU?oc=5",
-     "source": "China-US Focus",
-     "time": "2026-12-24T11:05:53+00:00",
-     "summary": "Can AI Deliver for China’s Economy? China-US Focus",
-     "flag": null
-    },
-    {
-     "title": "Broken from inside: Ex-Microsoft, Amazon techie laid off twice in just 3 months",
-     "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPNzEtRjhLbWVjb3ZOdlhhb3VrOHZQanBDN0VZS3JVZGRGdGxKbTB4T25lbldyNUJ3bnlROFAtOXFlRFNKaHZxcEppQjlValA2LXZhVmY0eGtzR21zQXl5ZWtiZk5tc2dxMXhURGhRVUhnLUJzN3ZXU1ctbHdZcUZjV1JQMjRBTUVWY0Z6Tm8tZEU5aUxOUExLdUNJd3h4YnJqRjJXSzgyOTl6VlJpQWtuci1SY1lQUkJRWEJzVWdQR3hjNk0zNFRydDNGbVhtX2hQWVhjTFp0UUtuV2pu0gHiAUFVX3lxTE84R2pqVXhEeTZDZUJiSzdMbUR0Y29UTTJ3TC1OOE5vYldIbHVkYlBBMEREYkdSeEpPNURVWEcxeVpneHFVWjZicGNNTDZESTFUQjNWelUxRnQ2ZnNoMWxnODJzQzhFWDdRRUJ1NktPcGFsV0ZkVkFPUkNGaHQ4YmFWcndsekpGeWkwZWNlbVBUQWRLalZNTFFCLVVnS1Y4YjEzMTExU3hvMlpzeDAzS2NIMWZZa0ZUbUljMk5OWTMxNUR3YTNxWU1MR0VGc2xBLUF6eGRNcm1QaWpmb2x2aGM5TXc?oc=5",
-     "source": "India Today",
-     "time": "2026-12-24T11:04:56+00:00",
-     "summary": "Broken from inside: Ex-Microsoft, Amazon techie laid off twice in just 3 months India Today",
-     "flag": null
-    },
-    {
-     "title": "India's Hiring Market Is Shifting Towards Skills, Specialisation And Flexibility",
-     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNRkxHMzJNaFhaT3lJaXczSmhKd2VpNDFTaEVwY2xPR1J4SEI4bkpNQllNM2dRU1V0RFRqZzRPaWtWT3VlNkVNWnljdVpSTGxwTUNwVngzdDlVY2tXajR6U0hoUnhVZXI2TGFiaWtBY3BGNlZHeUJpcFdXQWZLOS1rX0k3eEpGWFBUUk5qVW9BbWkyRGppN2tfWnlqMEpsSzhkdXNvaXdFeUhIODY3RFBXNTdEYzlEaGM?oc=5",
-     "source": "The Core",
-     "time": "2026-12-24T10:25:23+00:00",
-     "summary": "India's Hiring Market Is Shifting Towards Skills, Specialisation And Flexibility The Core",
-     "flag": null
     }
    ]
   },
   "fraud": {
    "label": "Company Fraud",
    "items": [
+    {
+     "title": "ServiceNow, Inc. (NOW) Investors Have Opportunity to Lead Securities Fraud Class Action Lawsuit - Kessler Topaz Meltzer & Check, LLP",
+     "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxOMFVUMWg3ZG5FYlktWVhFNmVMc1JYQlNVLWppOVZMWTV0aENNS1FES29MMGpweHlwX2s1XzJqVnpCZksxT0hjc2hnaEwzeUVTSUhXRC1vRWFsOGN1WnhSeng2bW1XNWFubDBSSDFmVnpaaU9TMFFhVmFvaHdIa2ZLSHk3N2xwWnl1TFhzbkNfYmY0dUpEeVFqVWpfOFFnYlZrRlcwMmVsMlN0TXVBOUU4d0s2YTlsRVNDWnlObEx4NGYtT052dnlxOVByeWJRMmliRUdlYnlzeGlYY1pMa0dtZDhxdmFyUUNlSTRxakdlUTB6SHZEOWlVSFNlbk9FTXdXV0o1dzhDVE9hOWZCOU1n?oc=5",
+     "source": "PR Newswire",
+     "time": "2026-12-25T23:15:00+00:00",
+     "summary": "ServiceNow, Inc. (NOW) Investors Have Opportunity to Lead Securities Fraud Class Action Lawsuit - Kessler Topaz Meltzer & Check, LLP PR Newswire",
+     "flag": "fraud"
+    },
+    {
+     "title": "CTVA Class Notice: Corteva Investors are Notified of the",
+     "url": "https://news.google.com/rss/articles/CBMi2gJBVV95cUxPRmt0dFViMjlXOU1DRlEyVXB0cHAtSzdfbDdtc25jb0tfWDZ0Y29JLXcwWjc5Slp3OUtoN0JBUkZlZ0pBampYRGNrRm5MMm90VlgxTm1ubnI5SUpWYTBoV2ZCNTJoUkVHOVBtbVd3cW1EM19HWGQtVU52dzdUcjRfck5wZUhzamI2S3hRWXMycTJRYm5EaDRhUDZtMnFRU1JNcDZ5dFJEd1RfQ3g1TG9fcWFtWXhTZXRldGdPaTJuM1JKYy1MM3FpSDZHRmg5OHBVRE9LT3hodGFhTWtGWW51RjZocl9zZm1Fc0k4SUNkblZjcnhtTWhETEF3VnFuaFFGTGg5VTNwR0hVeTlOUXhuOVNSS0pfMmtwdTA4dTg5bVNtcXU3ODZjS1A0TUpkWk5wWFZPMEdIT2lJTGFnYnZwQVY3NTh5UVFwM0NTTjRTMmpJVUZNNGJuNUZB?oc=5",
+     "source": "GlobeNewswire",
+     "time": "2026-12-25T22:07:00+00:00",
+     "summary": "CTVA Class Notice: Corteva Investors are Notified of the GlobeNewswire",
+     "flag": null
+    },
+    {
+     "title": "PCT Class Notice: PureCycle Investors are Notified of the",
+     "url": "https://news.google.com/rss/articles/CBMi2wJBVV95cUxPYzRWbmszd2IwY1dBMjlVMldOLU9vSXN1VWxMeVk4bVRJVDl6ajlscmNsdkhLTGRRUGVIMlYtdGNlZFFXbjYwNWV4aXJNemhZcVNMNDUwZnBhaEVraDl3elB4d2RUd0xGWS04VHlKWE9MNnoxdFRJWU1PNVcybEVvb29zTDRmeTljSzIwejB0TUJzcXpVZkZwMDlCSkRnOGs0QnZGTHRIbFNWYkVSZU9Yc3ROMmJEQnJHMFRsZkRXTFc5ZG03ZXBzRDEzY2RzRDVVQzUwODIyOU1SOWNGbUItMTA3SWJ2NGxKLU5ycENlZXphSFpPSEU0bTJGalF6ZWMxMzZiMjVZeS1uUjZTUmdTazFCeUtOM0pXWG1KZEVZNklBVkVYZVYyUFI2YUY0RTY4Q2lBUTIyTmJCUWZIa0pha29XallXQ2JOMll5dzAyYnU2TkEwQ1pwUEJuQQ?oc=5",
+     "source": "GlobeNewswire",
+     "time": "2026-12-25T22:07:00+00:00",
+     "summary": "PCT Class Notice: PureCycle Investors are Notified of the GlobeNewswire",
+     "flag": null
+    },
+    {
+     "title": "Portillo’s faces a securities-fraud class actio...",
+     "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPMjJnZFR6UEoxTkk4aUFkT29IOHl4V2RxMWZueXhwYmk5UWJzbk1zM2tKWF9mR1h1d3d6T0ptdUczS1U1cE9ETkFYOXlXdGVqNXRMRTU0N0V4WUt0NDJMaXFYMTFFQWlwNi1mM0t2eFV4VVVoaXZNYUZFTjNIblFmZTZJaGlnOE0?oc=5",
+     "source": "Pluang",
+     "time": "2026-12-25T21:35:44+00:00",
+     "summary": "Portillo’s faces a securities-fraud class actio... Pluang",
+     "flag": "fraud"
+    },
+    {
+     "title": "ALHC Investigation Notice: Alignment Healthcare Investors",
+     "url": "https://news.google.com/rss/articles/CBMiygJBVV95cUxNLUtCbGQ2S1lCcXU0N1otWDVjU0RZanN0RmphRDFTMklBcUJTajc3UlE3b1V0azJLdE9KMWVySFJLZW4yNEkzelZLZTFQWDRnMVR0akE1OFd1X1ctVlJpN1NERG15UlhxRjBiTlpmenVOclVReVByc3FlTDVHN2NtY3ZpUkJlclNYSy1fSW1rX2hnZzA0bzhCdWlvZGttWFpsQTZoTTBnOEhjMm5NVURabVUxNEdNdkgxc0FPSXdJSmxWUU9UMEQ5YS1xdU5vaVBxenBVaHE4Qnhfal9kNlFyVmF6Mjh3QVNaRUstSEpqY2xSdnhxdWNrTDRRVUVOMDdMWnVaNjRKUTlLU0t4VDNEbXNyTlE2NEdselI0a25QdFJTZjJFQ0FPa3lwTnNjX1dvalV2SUpzWjFEaGU2OXdqaXZtVTVkTHR1a1E?oc=5",
+     "source": "GlobeNewswire",
+     "time": "2026-12-25T21:07:00+00:00",
+     "summary": "ALHC Investigation Notice: Alignment Healthcare Investors GlobeNewswire",
+     "flag": null
+    },
+    {
+     "title": "NOW Class Notice: ServiceNow Investors are Notified of the",
+     "url": "https://news.google.com/rss/articles/CBMi2wJBVV95cUxOU1JVQ2EwQUpQbUhvSl9NN0t3a2VmWVBZU0ZCTlVJcXlWemxSZWNydnlrVzR2YlMtOXlwMjM0RUg0WnppdXBLWWM4eFFPZ1dWLTFOXzB4ekx2ZzU0SG5YZDVMZV9OWnVKWU9fU2pfemlyVTJ5c0xVZEZqUEZicVRocXo2NURzLW1DNXJUd005OEdlcWdYZk4weGVXMTA0ZlBNMUF3QTRlRDVhOWoxRUZja1hjMzVzU0VkcnhaZ0h1UEZZZlJIN2E0VURSQV9IcGJoU3FKTGFyeS0tM1VUd3lUczU5NFVqY1AwQjBEd0toajJNY1pmaWNfaW5nQnZtZzRydWotZFI2dUtHNDZzRGJ6cVd0RVlXV1hxOUg0UWNjTVE2ZGc1a1hkYnRyeEhiQ042TUJqNE5IQ0xQQ2V0TDM3Z2dEaWdMUzhsLVBFbm9iRG5yTmlwY090TktNbw?oc=5",
+     "source": "GlobeNewswire",
+     "time": "2026-12-25T21:07:00+00:00",
+     "summary": "NOW Class Notice: ServiceNow Investors are Notified of the GlobeNewswire",
+     "flag": null
+    },
+    {
+     "title": "KGC Class Notice: Kinross Gold Investors are Notified of",
+     "url": "https://news.google.com/rss/articles/CBMi3AJBVV95cUxOTHc5RXYtWDczSTFqWkprZi1GOC1GcXJaQ3pmdVBWc2dicXgtWUc5UGFYN1ZQbTJrQzJpWFF0bDNnN2R5R0JQMEdCNmpSNEdnc2ZMQVNJcnp4QjhPM3JubGpma215SVp2d0FCaGsyRWVhdkdUUVdlQ0IxVllldXExNVJXSkR2WXBuR25pQzBCMVJWY19INzVLWXFCejQyZnlZdGNBbEdfZEZOZ0UyZEhhZDJWMzh2VXQ2VGJFN1g1cFYzd2hGSG1GZlFVSEZraWtQWG93U2Jyc2MxY1p6TS1aRncwYm1HdmtPLWxDQ1N2Vzk4RmNnSTdsQzhWZm5BeHZOSmpRYzIwTS13WldmOWQtYXlId2RtTjVDX0E5NVE0OUxWc21KRVZxYXZHcGZVNnZwU1NrVFRVcS0waWh1QkdTaXBQUVBMb01jZ3U5RGlGQ3N5clZQMW0tNmx2RkU?oc=5",
+     "source": "GlobeNewswire",
+     "time": "2026-12-25T21:07:00+00:00",
+     "summary": "KGC Class Notice: Kinross Gold Investors are Notified of GlobeNewswire",
+     "flag": null
+    },
+    {
+     "title": "PTLO Class Notice: Portillo’s Investors are Notified of the",
+     "url": "https://news.google.com/rss/articles/CBMi3AJBVV95cUxNNXg2bXQxb2U5VlV5QmFfQkRNSEZaLW5XU1Z3SEdfTkJIMk1NWkxkTWdyTDJBalhLdnNoa3Q0a2ljdFJ4MGp5Wno2d2JDWE5rRTlqYjgwaWIyVFgwTFp2eTBtX2RfdTkySlh1b1dHejltenFRYk9XNC1rb09ZOFVwYmVULTFyUDBGNFkzdlZoNFQ5LURZdXMzaWFfdjBieWJkQ2lmRjdzbVBpNGZQem9sYzBIX2ZPRHk3aURiamU1WWRQUkJnbmlaVUg3bWpyZ2lTQXAwM2xVVnNSLTBKMUIydzNINVRNbFM0bEhJWW1mRGZxWS1iQXZFdkU1UlFOWVdTdU04R2hRd3pLWXZnb2RBZTJjekZlb3BEbEg3akxrLU9sN2lQNE5jWHhBNUVCZVJzbWFsdjZaOEJWUVUxUkhYdmxvSkhmaVc0NDdScllPNDBBQ3d5dk14V1ZEcUQ?oc=5",
+     "source": "GlobeNewswire",
+     "time": "2026-12-25T21:07:00+00:00",
+     "summary": "PTLO Class Notice: Portillo’s Investors are Notified of the GlobeNewswire",
+     "flag": null
+    },
     {
      "title": "Goa Taxi Row: Startup CEO Says Driver Charged Rs 700 Extra For Second Beach Drop",
      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPTWJpM1NUeGhZU0Y3NVJ6UVVQczg0SzJ2Z285V3hpRzVaei1EdWY3bFAxMmgwT3hyVlVkVTJ4RDljX3VVbkgxNHA3NkR1QXV3UXhVNGlfZGtJeE1TNFY3MUJWdzd2dU9reEQ3TnZVbDYxcjVBcHpjYVV1TkhKTEJQXzZYenEwS0g1YjlYTkRxSUhEZjBOcVdSZzQwZVFQcnZ0TlJTWVBpNklScEx0aVU0RTRyMDNjQk5CVkJMWjI1WUd5d9IBygFBVV95cUxOZHNBX1hOcEc5ODhSSzBLc2NMYlhabjFCSmNvRmJXNkNBT1F2bDJGc3BWaWZiNzVzelU2QzVJZkFqSmk3LXJqQUZ2R09yZUNEdE4wM05WNV9SX2x5WEpFWk5rNU9pd2lBQUtKREFjcS1DYVZ6dGhhejdLb1czaE16WWpjSUVEcDEwLXd6VTJkSnZEbnpFcldad1NraElpcWV1WGt2anlqNUdWcVROMENkVVpuRENQelpEVlMyTGhUVWI3eE9SZGhjTkpB?oc=5",
@@ -988,11 +1052,11 @@
      "flag": "fraud"
     },
     {
-     "title": "Indian-Origin CEO Charged In $5.9 Million H-1B Visa, Loan Fraud",
-     "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNRlBOYTgzX29qUU83VE9HR2FXQ2ZqNmliem5Gc0IzVDA0QTctZzBXdEJaQ2NqNkNra2h0d1VwNGpFZ0IwR3d4Y1ByalRNc1NFNjRGVGZRZnJQR3NrQjg0M0tHdnEweVpCYzNJclpKaXgxR2VRTEFRQnB3bEs5RlVWUUhXZmpRLXhQOW04Vl82amFUS1F0d1V3cFNSVXprOXJUUnVGLXVlVGRjTkxYZGNJTWlNQnVrWWRRb29TbWZOM2ZWejFSUE1TUnVHV1piaVhwbHc4bmxfMzHSAeABQVVfeXFMUG9VUlFtdWp5bmJNclN6ZjFoNko5N01PYnZJN1FDRmliWlZiMEJwNElra3hjREJoSmRiMGpJQ2pFRWQ0eXRfVHFSSVNaS2xlTmM3STJQU3k5SVlGeXFFZ250T1hDa05ScERmRUpiQ2RHanQ3UG11Si1LZU5qRm9IeDlNWnlyWnRNV3FLdjFKR1pBd05FSHpEeW10X1JlbF8wUlNpY1pZQ25pVUFlcFZFWjNqem9VbVRtQUoyQWNsMnd2cEtXVHpaV2t5T0FTMzZfRGp4em8tZl9JYXVqLTVOZXo?oc=5",
-     "source": "NDTV",
-     "time": "2026-12-25T09:41:10+00:00",
-     "summary": "Indian-Origin CEO Charged In $5.9 Million H-1B Visa, Loan Fraud NDTV",
+     "title": "A securities-fraud class action has been filed ...",
+     "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPRF9lbWNTOUQ2eFJfRkZLejlta0stcElfUFFpaHpkWDNyMzRqWEE4ajJ1Vkg1OFAwWDl4T2xuUlVBalE1R0tGSmp6OWU4ek51cGRwdWVieWowZlNjTDNEOUdWUUlyRXBCc0tfTXoyWnZrdlVNRGZfcHlOY053TnVxUWhKaw?oc=5",
+     "source": "Pluang",
+     "time": "2026-12-25T09:25:30+00:00",
+     "summary": "A securities-fraud class action has been filed ... Pluang",
      "flag": "fraud"
     },
     {
@@ -1005,10 +1069,10 @@
     },
     {
      "title": "GOF Investors Have Opportunity to Lead Guggenheim Strategic Opportunities Fund Securities Fraud Lawsuit",
-     "url": "https://news.google.com/rss/articles/CBMiuwJBVV95cUxNRFoybmhoMkhtUWYzbkpfT0c1NmNWR3FFeXhfNFpyZk84dmlWNjdzdGJwZ05ieWRDd2NRNWZpRk1XM0pNWk9FZk4yM1pnQkhfZk1BaExXaGppM1FYZlgwVFBncnFoVV9JQWN6TTNtSndaSWVxa21iRmhDOHFsclFyUXVpcjVvdnpLdWxSNktpYUhxNGdjTFE0eG5Pclk4T1M5S0R2VnlVbTJPUnZSOHEtc0ZHNWtQYjdFb2w5Y3prV2h6azA5eGpud2pUOWxlUVVkRjNpSWVyTWF2YTFoZEZxUlpIWHFYYTVPZ25qREZHWkl1N1hRMXhJSlk0TUN4MFVROVRJbC1Nb3l5VDQyaDg3MVhtMV9NX1FKbDFyLWxjR0M5Y2dSaTBQU2g4cURLQ0pTaE1YYndIdkM3VnM?oc=5",
-     "source": "The Conway Daily Sun",
+     "url": "https://news.google.com/rss/articles/CBMisAJBVV95cUxQSjRjWXN2TW5qNUNXTVNqYUlndHRjNzQwY1ptNGtvSFF0MFlNN1NtSjlxaG5sdjZJRldXZ3FHV3diWHdfMmhTSGphQnlKSFNINk81bWFuelNXOEotSmw2YzNZZ3RjS3QydktCQWhIYWdTQ1FDN25jQ1NTQlVyN1dMb21HR1NDd19QSzhrWi1WR1dxazd2SnhnT1JKQ04yUnhfenBCcERLMWd5VG1WR3BIWG12eUFVTUJOME05UjhPMmYtVXViRzFRNExTVkhMNDJLbVZUUzRQMGxLSk5VZ3pzMWRVck90aHNsSm1SSDc0TFNIdURoel9ITDlPMkRpbTZuTU4zV0dTUE9RSmh3V25JMi1tNk9uMmhoY1REbXBIdmRWWlFnN014VnhPTUhHZHdm?oc=5",
+     "source": "WV News",
      "time": "2026-12-24T23:35:00+00:00",
-     "summary": "GOF Investors Have Opportunity to Lead Guggenheim Strategic Opportunities Fund Securities Fraud Lawsuit The Conway Daily Sun",
+     "summary": "GOF Investors Have Opportunity to Lead Guggenheim Strategic Opportunities Fund Securities Fraud Lawsuit WV News",
      "flag": "fraud"
     },
     {
@@ -1017,14 +1081,6 @@
      "source": "Northeast Mississippi Daily Journal",
      "time": "2026-12-24T23:03:00+00:00",
      "summary": "NOW Investors Have Opportunity to Lead ServiceNow, Inc. Securities Fraud Lawsuit Northeast Mississippi Daily Journal",
-     "flag": "fraud"
-    },
-    {
-     "title": "NOW Investors Have Opportunity to Lead ServiceNow, Inc. Securities Fraud Lawsuit",
-     "url": "https://news.google.com/rss/articles/CBMimwJBVV95cUxNUVR5Q0tsMTN1OW9VajB6eXJxUlhNb1hzenR6UU1WTkNOX3k4VlJWZWN4QkxLaDEzc2JuV0x3dEtZS1YzUjV1V2NXakJCZzdUWnFuYVcxR3gxM1JuTDF6S2xHUXFZQzVhNFFaQTJNNmZ0dDNYaUo2a3Y4WkQybW5TLVRxN2hVTk1ObXRVN2tyVnNvUlprR1RITDNmc25rZ1d2OGJjYnpPODFwdWdoSjZkOWJWLUZTZjZGdi16TkYtUm1OcjAzZDQ3MzYyNHVEelY4WXZjLUhMSWVWRDJLakdybjJObERKLVVHM2JNUnNhY2xjb0RLWmxEdVpzWDhEY25jT1NFOHJ5YWJGN2FFMGRQVUY2ZmtSSVFVb3pF?oc=5",
-     "source": "herald-dispatch.com",
-     "time": "2026-12-24T23:03:00+00:00",
-     "summary": "NOW Investors Have Opportunity to Lead ServiceNow, Inc. Securities Fraud Lawsuit herald-dispatch.com",
      "flag": "fraud"
     },
     {
@@ -1204,6 +1260,14 @@
      "flag": "fraud"
     },
     {
+     "title": "Portillos Faces Securities Fraud Class Action Over Expansion Claims",
+     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9yTlViS3IxWkpHX1B1aFcyMkxjWk96QVBMcmdQV2dYdE03ZkctaXpwWmJhTTZfZDY0dTEyRTVRRDhvSlUwTFA2cVZVRVZUeEkzWmd3eDFrV0U5NXR3dWpmV001SmRlcFQ2?oc=5",
+     "source": "cwibc.co.id",
+     "time": "2026-12-23T13:29:16+00:00",
+     "summary": "Portillos Faces Securities Fraud Class Action Over Expansion Claims cwibc.co.id",
+     "flag": "fraud"
+    },
+    {
      "title": "Startup and manufacturing boom helping India turn scientific research into products: FAST founder",
      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQSkhINF9MaUVzNjhLSU9zOHdNenk5NFpMYmhsY1ZNbTBoY2VDb2I5S21DQklZVGUwSXpvRG1RMU1wWjhLa1VfX2tPSlpBVURTM3h6OUo4em44NHBENEt4VFF5bHJESEo2dmFmNTNHMThseWplcm1hQWhlenNZd2NYN2VMTEhkMjFmekZobWUtR1lZZGI4Y0xBWlJLb1dkUkhuZkpsUU9GSmd4cm0yZk9HcDRiZTFvajVSR0p4MEVLVjliaUd0d0hfbG1TMk12SkcxYnRYbnZFQQ?oc=5",
      "source": "www.indiagazette.com",
@@ -1234,70 +1298,6 @@
      "time": "2026-12-23T12:00:00+00:00",
      "summary": "A federal grand jury has returned a four-count indictment against a 40-year-old Laredo resident for allegedly transporting an illegal alien resulting in serious bodily injury and placing a life in jeopardy and conspiracy to do so",
      "flag": "fraud"
-    },
-    {
-     "title": "Hartford Men Charged with Trafficking Narcotics through the U.S. Mail from Puerto Rico",
-     "url": "https://www.justice.gov/usao-ct/pr/hartford-men-charged-trafficking-narcotics-through-us-mail-puerto-rico",
-     "source": "Justice News",
-     "time": "2026-12-23T12:00:00+00:00",
-     "summary": "JOHN CARLOS TORRES, 25, and CARLOS MONTERO ROSADO, 32, both of Hartford, have been charged by indictment with narcotics distribution offenses.",
-     "flag": "fraud"
-    },
-    {
-     "title": "Federal grand jury indicts Attica man for producing child pornography",
-     "url": "https://www.justice.gov/usao-ks/pr/federal-grand-jury-indicts-attica-man-producing-child-pornography",
-     "source": "Justice News",
-     "time": "2026-12-23T12:00:00+00:00",
-     "summary": "A federal grand jury in Wichita returned an indictment charging a Kansas man with producing child sexual abuse material (CSAM).",
-     "flag": "fraud"
-    },
-    {
-     "title": "Former Indianapolis Daycare Operator Sentenced to Federal Prison for Government Program Fraud",
-     "url": "https://www.justice.gov/usao-sdin/pr/former-indianapolis-daycare-operator-sentenced-federal-prison-government-program-fraud",
-     "source": "Justice News",
-     "time": "2026-12-23T12:00:00+00:00",
-     "summary": "",
-     "flag": "fraud"
-    },
-    {
-     "title": "Minnesota Man Pleads Guilty to $3.4 Million Conspiracy to Defraud Medicaid Housing Services Program",
-     "url": "https://www.justice.gov/usao-mn/pr/minnesota-man-pleads-guilty-34-million-conspiracy-defraud-medicaid-housing-services",
-     "source": "Justice News",
-     "time": "2026-12-23T12:00:00+00:00",
-     "summary": "",
-     "flag": "fraud"
-    },
-    {
-     "title": "Portland Repeat Offender Sentenced to Seven Years in Federal Prison for Armed Fentanyl Trafficking",
-     "url": "https://www.justice.gov/usao-or/pr/portland-repeat-offender-sentenced-seven-years-federal-prison-armed-fentanyl-trafficking",
-     "source": "Justice News",
-     "time": "2026-12-23T12:00:00+00:00",
-     "summary": "A Portland, Oregon man with multiple prior felony convictions has been sentenced to seven years in federal prison for trafficking fentanyl and illegally possessing firearms, including a loaded handgun and a sawed-off shotgun.",
-     "flag": null
-    },
-    {
-     "title": "Justice Department Secures Relief from Colorado’s “Algorithmic Discrimination” Law",
-     "url": "https://www.justice.gov/opa/pr/justice-department-secures-relief-colorados-algorithmic-discrimination-law",
-     "source": "Justice News",
-     "time": "2026-12-23T12:00:00+00:00",
-     "summary": "Today, the Justice Department announced that because Colorado has repealed its “algorithmic discrimination” law, the Department has voluntarily dismissed its complaint in intervention against the State. Super intelligence (SI) company xAI challenged the…",
-     "flag": null
-    },
-    {
-     "title": "Dunlap Man Sentenced to 132 Months in Prison for Attempted Child Enticement and Possession of Child Pornography",
-     "url": "https://www.justice.gov/usao-cdil/pr/dunlap-man-sentenced-132-months-prison-attempted-child-enticement-and-possession-child",
-     "source": "Justice News",
-     "time": "2026-12-23T12:00:00+00:00",
-     "summary": "William Colgan, 20, formerly of Dunlap, Illinois, was sentenced on December 21, 2026, to 132 months in prison, to be followed by eight years of supervised release, for attempted enticement of a minor who was under 13 years of age and possession of child…",
-     "flag": null
-    },
-    {
-     "title": "Washington Man Pleads Guilty to Harassing Endangered Hawaiian Monk Seal by Hurling Large Rock at Its Head",
-     "url": "https://www.justice.gov/usao-hi/pr/washington-man-pleads-guilty-harassing-endangered-hawaiian-monk-seal-hurling-large-rock",
-     "source": "Justice News",
-     "time": "2026-12-23T12:00:00+00:00",
-     "summary": "",
-     "flag": null
     }
    ]
   },
@@ -1305,19 +1305,43 @@
    "label": "Trending",
    "items": [
     {
+     "title": "Anthropic employee confirms Opus 5.6's paranoia about rules and guardrails",
+     "url": "https://twitter.com/_sholtodouglas/status/2136543791209455758",
+     "source": "Hacker News: Front Page",
+     "time": "2026-12-25T19:58:31+00:00",
+     "summary": "Article URL: https://twitter.com/_sholtodouglas/status/2136543791209455758 Comments URL: https://news.ycombinator.com/item?id=51053188 Points: 174 # Comments: 111",
+     "flag": null
+    },
+    {
+     "title": "Freenet 1.0",
+     "url": "https://freenet.org/about/news/freenet-1-0/",
+     "source": "Hacker News: Front Page",
+     "time": "2026-12-25T18:01:56+00:00",
+     "summary": "Article URL: https://freenet.org/about/news/freenet-1-0/ Comments URL: https://news.ycombinator.com/item?id=51052051 Points: 667 # Comments: 213",
+     "flag": null
+    },
+    {
+     "title": "Inference Cooperative",
+     "url": "https://docs.inference.coop/",
+     "source": "Hacker News: Front Page",
+     "time": "2026-12-25T15:49:54+00:00",
+     "summary": "Article URL: https://docs.inference.coop/ Comments URL: https://news.ycombinator.com/item?id=51050669 Points: 277 # Comments: 106",
+     "flag": null
+    },
+    {
+     "title": "Ask HN: Does Anthropic use opted-out Claude traces to build RL environments?",
+     "url": "https://news.ycombinator.com/item?id=51050528",
+     "source": "Hacker News: Front Page",
+     "time": "2026-12-25T15:34:21+00:00",
+     "summary": "Just read through Anthropic’s privacy policy https://www.anthropic.com/legal/privacy Section 10 says about my inputs and outputs: To improve the Services and conduct research (excluding model training) Section 2 says: ...to train and improve Anthropic AI…",
+     "flag": null
+    },
+    {
      "title": "Found a backdoor on my NixOS laptop",
      "url": "https://discourse.nixos.org/t/found-a-backdoor-on-my-nixos-laptop-disguised-as-a-nix-update-service/80793",
      "source": "Hacker News: Front Page",
      "time": "2026-12-25T14:59:10+00:00",
-     "summary": "Article URL: https://discourse.nixos.org/t/found-a-backdoor-on-my-nixos-laptop-disguised-as-a-nix-update-service/80793 Comments URL: https://news.ycombinator.com/item?id=51050196 Points: 304 # Comments: 175",
-     "flag": null
-    },
-    {
-     "title": "Coinbase Hack – $80M+ Stolen",
-     "url": "https://crypto.news/coinbase-confirms-corporate-funds-theft/",
-     "source": "Hacker News: Front Page",
-     "time": "2026-12-25T14:24:43+00:00",
-     "summary": "Article URL: https://crypto.news/coinbase-confirms-corporate-funds-theft/ Comments URL: https://news.ycombinator.com/item?id=51049880 Points: 168 # Comments: 24",
+     "summary": "Article URL: https://discourse.nixos.org/t/found-a-backdoor-on-my-nixos-laptop-disguised-as-a-nix-update-service/80793 Comments URL: https://news.ycombinator.com/item?id=51050196 Points: 505 # Comments: 390",
      "flag": null
     },
     {
@@ -1325,79 +1349,7 @@
      "url": "https://grugbrain.dev/",
      "source": "Hacker News: Front Page",
      "time": "2026-12-25T13:35:44+00:00",
-     "summary": "Article URL: https://grugbrain.dev/ Comments URL: https://news.ycombinator.com/item?id=51049398 Points: 396 # Comments: 133",
-     "flag": null
-    },
-    {
-     "title": "Opus disagreed with my decisions changed my project and lied about it",
-     "url": "https://twitter.com/ky__zo/status/2136193907243286847",
-     "source": "Hacker News: Front Page",
-     "time": "2026-12-25T12:45:18+00:00",
-     "summary": "Article URL: https://twitter.com/ky__zo/status/2136193907243286847 Comments URL: https://news.ycombinator.com/item?id=51048937 Points: 605 # Comments: 242",
-     "flag": null
-    },
-    {
-     "title": "KFC Japan breach exposes up to 17.45M app accounts",
-     "url": "https://japan.kfc.co.jp/news_release/8208",
-     "source": "Hacker News: Front Page",
-     "time": "2026-12-25T11:12:12+00:00",
-     "summary": "Article URL: https://japan.kfc.co.jp/news_release/8208 Comments URL: https://news.ycombinator.com/item?id=51048325 Points: 175 # Comments: 102",
-     "flag": null
-    },
-    {
-     "title": "Opus had silently removed full protein sequences from our mutation SFT data",
-     "url": "https://twitter.com/wufang40615703/status/2136311263143874671",
-     "source": "Hacker News: Front Page",
-     "time": "2026-12-25T05:34:38+00:00",
-     "summary": "Article URL: https://twitter.com/wufang40615703/status/2136311263143874671 Comments URL: https://news.ycombinator.com/item?id=51046440 Points: 1271 # Comments: 384",
-     "flag": null
-    },
-    {
-     "title": "Anacron was backdoored, what now",
-     "url": "https://codon.org.uk/~mjg59/blog/p/anacron-was-backdoored-what-now/",
-     "source": "Hacker News: Front Page",
-     "time": "2026-12-25T03:05:17+00:00",
-     "summary": "Article URL: https://codon.org.uk/~mjg59/blog/p/anacron-was-backdoored-what-now/ Comments URL: https://news.ycombinator.com/item?id=51045657 Points: 206 # Comments: 129",
-     "flag": null
-    },
-    {
-     "title": "What's New in Ruby 4.1",
-     "url": "https://nithinbekal.com/posts/ruby-4-1/",
-     "source": "Hacker News: Front Page",
-     "time": "2026-12-25T02:58:54+00:00",
-     "summary": "Article URL: https://nithinbekal.com/posts/ruby-4-1/ Comments URL: https://news.ycombinator.com/item?id=51045612 Points: 253 # Comments: 117",
-     "flag": null
-    },
-    {
-     "title": "A full 0-click AirDrop chain from a TLS bug",
-     "url": "https://calif.io/research/airdrop",
-     "source": "Hacker News: Front Page",
-     "time": "2026-12-24T21:42:31+00:00",
-     "summary": "Article URL: https://calif.io/research/airdrop Comments URL: https://news.ycombinator.com/item?id=51043148 Points: 414 # Comments: 122",
-     "flag": null
-    },
-    {
-     "title": "Backdoor in upstream anacron since Dec 2025",
-     "url": "https://www.openwall.com/lists/oss-security/2026/12/24/12",
-     "source": "Hacker News: Front Page",
-     "time": "2026-12-24T19:48:05+00:00",
-     "summary": "Article URL: https://www.openwall.com/lists/oss-security/2026/12/24/12 Comments URL: https://news.ycombinator.com/item?id=51041924 Points: 678 # Comments: 260",
-     "flag": null
-    },
-    {
-     "title": "An Arm Hackintosh with a Metal driver for AMD RDNA3 GPUs",
-     "url": "https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/",
-     "source": "Hacker News: Front Page",
-     "time": "2026-12-24T15:42:51+00:00",
-     "summary": "Article URL: https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/ Comments URL: https://news.ycombinator.com/item?id=51039008 Points: 544 # Comments: 238",
-     "flag": null
-    },
-    {
-     "title": "Open-source AI backers are organizing for a Washington fight",
-     "url": "https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight",
-     "source": "Hacker News: Front Page",
-     "time": "2026-12-23T19:17:45+00:00",
-     "summary": "Article URL: https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight Comments URL: https://news.ycombinator.com/item?id=51027595 Points: 1849 # Comments: 648",
+     "summary": "Article URL: https://grugbrain.dev/ Comments URL: https://news.ycombinator.com/item?id=51049398 Points: 565 # Comments: 184",
      "flag": null
     }
    ]
@@ -1408,7 +1360,7 @@
     {
      "title": "walidboulanouar/freefall",
      "url": "https://github.com/walidboulanouar/freefall",
-     "source": "★ 43,497 · Python",
+     "source": "★ 43,645 · Python",
      "time": "2026-12-15T00:03:35Z",
      "summary": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
      "flag": null
@@ -1416,7 +1368,7 @@
     {
      "title": "Bndrwe/bob",
      "url": "https://github.com/Bndrwe/bob",
-     "source": "★ 4,044 · Python",
+     "source": "★ 4,079 · Python",
      "time": "2026-12-18T20:56:48Z",
      "summary": "A 3D modeling, lighting and rendering engine for AI agents. One 1.25 MB file, no dependencies.",
      "flag": null
@@ -1424,7 +1376,7 @@
     {
      "title": "nexu-io/opentv",
      "url": "https://github.com/nexu-io/opentv",
-     "source": "★ 2,539 · TypeScript",
+     "source": "★ 2,551 · TypeScript",
      "time": "2026-12-14T16:35:31Z",
      "summary": "🎬 Open-source Higgsfield & LibTV alternative — 200+ viral short drama & motion comic templates with 1-click remixable workflows. 🤖 Built for 20+ coding agents (Claude Code, Codex, DeepSeek) with $0…",
      "flag": null
@@ -1432,7 +1384,7 @@
     {
      "title": "yushu-ing/MacOverseas",
      "url": "https://github.com/yushu-ing/MacOverseas",
-     "source": "★ 1,861 · Swift",
+     "source": "★ 1,873 · Swift",
      "time": "2026-12-16T07:40:07Z",
      "summary": "【Mac解锁助手 / MacOverseas】开源原生 macOS 跨区解锁与 Siri 大模型伴侣：免关 SIP 解锁 Siri 接 Claude·DeepSeek·GPT·Gemini / Apple News / 国际地图 / 私密代理，及国行 Apple 智能。Unlock Apple Intelligence, Siri LLM, Apple News, Global Apple…",
      "flag": null
@@ -1440,7 +1392,7 @@
     {
      "title": "Sudhendra/pretrain-index",
      "url": "https://github.com/Sudhendra/pretrain-index",
-     "source": "★ 1,807 · TypeScript",
+     "source": "★ 1,809 · TypeScript",
      "time": "2026-12-19T21:14:14Z",
      "summary": "Markdown-first pre-training knowledge base & lite-graph: 354 specs, 1,450 edges, 24 frontier lab fleets, 1,104 live-verified sources, REST/Scalar API & MCP",
      "flag": null
@@ -1448,39 +1400,31 @@
     {
      "title": "rustyardorg/rustyard",
      "url": "https://github.com/rustyardorg/rustyard",
-     "source": "★ 1,643 · Rust",
+     "source": "★ 1,666 · Rust",
      "time": "2026-12-14T13:17:13Z",
      "summary": "Free, open-source app store and package manager for Rust apps. Includes an MCP server for AI agents, a REST API and an open registry.",
      "flag": null
     },
     {
-     "title": "Exploit-Garbage/Plumb",
-     "url": "https://github.com/Exploit-Garbage/Plumb",
-     "source": "★ 940 · Python",
-     "time": "2026-12-12T12:06:44Z",
-     "summary": "Autonomous multi-agent 0-day vulnerability research system for closed-source, self-hosted software — real deployment, live RCE verification, and full reasoning traces.",
-     "flag": null
-    },
-    {
-     "title": "A7s-AI/a7s-builder",
-     "url": "https://github.com/A7s-AI/a7s-builder",
-     "source": "★ 880 · TypeScript",
-     "time": "2026-12-14T15:33:41Z",
-     "summary": "Wish-driven coding for production-grade products — Agent-native full-stack builder for Cloudflare Workers, D1, R2, payments & A7s Analytics. (MIT)",
-     "flag": null
-    },
-    {
      "title": "thom-heinrich/piratecontextprotocol",
      "url": "https://github.com/thom-heinrich/piratecontextprotocol",
-     "source": "★ 859 · Python",
+     "source": "★ 933 · Python",
      "time": "2026-12-20T12:23:43Z",
      "summary": "A link is all you need to connect your LLM to anything you control. That's the premise behind PCP (Pirate Context Protocol). No plugin, SDK, or vendor approval. PCP writes over GET (we know it's…",
      "flag": null
     },
     {
+     "title": "A7s-AI/a7s-builder",
+     "url": "https://github.com/A7s-AI/a7s-builder",
+     "source": "★ 881 · TypeScript",
+     "time": "2026-12-14T15:33:41Z",
+     "summary": "Wish-driven coding for production-grade products — Agent-native full-stack builder for Cloudflare Workers, D1, R2, payments & A7s Analytics. (MIT)",
+     "flag": null
+    },
+    {
      "title": "erfanzar/inferrax",
      "url": "https://github.com/erfanzar/inferrax",
-     "source": "★ 782 · Rust",
+     "source": "★ 798 · Rust",
      "time": "2026-12-22T23:17:36Z",
      "summary": "Independent Rust + Metal 4.1 LLM inference and serving engine for Apple Silicon — runs 95B MoE models in ~23 GiB RAM",
      "flag": null
@@ -1488,7 +1432,7 @@
     {
      "title": "zeeekh35k/deepseek-pojia",
      "url": "https://github.com/zeeekh35k/deepseek-pojia",
-     "source": "★ 565 · Python",
+     "source": "★ 665 · Python",
      "time": "2026-12-23T22:15:33Z",
      "summary": "deepseek破甲：DeepSeek 破甲提示词 / 预设 / 规则，首轮 Low 手选 Max、多轮重锚、冷启动预热 + 宿主清场，v4.2.0，自测 100% 通过。",
      "flag": null
@@ -1520,7 +1464,7 @@
     {
      "title": "kamalyes/ransom-guard",
      "url": "https://github.com/kamalyes/ransom-guard",
-     "source": "★ 177 · Rust",
+     "source": "★ 178 · Rust",
      "time": "2026-12-19T07:30:02Z",
      "summary": "轻量级终端勒索防护与响应（EDR）：实时进程/网络/文件监控、蜜罐诱饵、本地病毒库与全量哈希（MalwareBazaar）、威胁情报联动与自动处置，支持 Windows / macOS（Rust + egui）",
      "flag": null
@@ -1532,6 +1476,14 @@
      "time": "2026-12-15T10:02:53Z",
      "summary": "Registro ciudadano de brechas de seguridad y datos personales en España. Historial de empresas, fuentes y manifiesto.",
      "flag": null
+    },
+    {
+     "title": "Barrierpacut/vibe-audit",
+     "url": "https://github.com/Barrierpacut/vibe-audit",
+     "source": "★ 101 · Shell",
+     "time": "2026-12-24T18:01:02Z",
+     "summary": "Local-first AI code security scanner for vibe coding. Catch missing auth middleware, IDOR, hardcoded secrets, and logic bugs shipped by Claude Code, Cursor & Codex. Single binary, zero Docker,…",
+     "flag": null
     }
    ]
   },
@@ -1542,7 +1494,7 @@
      "title": "SUPREME",
      "url": "https://www.nseindia.com/get-quotes/equity?symbol=SUPREME",
      "source": "+19.98% · ₹32.91",
-     "time": "2026-12-25T18:08:14.261080+00:00",
+     "time": "2026-12-26T00:46:12.466498+00:00",
      "summary": "Daily price change on NSE",
      "flag": null
     },
@@ -1550,7 +1502,7 @@
      "title": "TRUALT",
      "url": "https://www.nseindia.com/get-quotes/equity?symbol=TRUALT",
      "source": "+17.83% · ₹345.90",
-     "time": "2026-12-25T18:08:14.261080+00:00",
+     "time": "2026-12-26T00:46:12.466498+00:00",
      "summary": "Daily price change on NSE",
      "flag": null
     },
@@ -1558,7 +1510,7 @@
      "title": "PRISMOYO",
      "url": "https://www.nseindia.com/get-quotes/equity?symbol=PRISMOYO",
      "source": "+16.12% · ₹17.50",
-     "time": "2026-12-25T18:08:14.261080+00:00",
+     "time": "2026-12-26T00:46:12.466498+00:00",
      "summary": "Daily price change on NSE",
      "flag": null
     }
@@ -1572,7 +1524,7 @@
      "title": "SHALPAINTS",
      "url": "https://www.nseindia.com/get-quotes/equity?symbol=SHALPAINTS",
      "source": "-19.00% · ₹104.99",
-     "time": "2026-12-25T18:08:14.261080+00:00",
+     "time": "2026-12-26T00:46:12.466498+00:00",
      "summary": "Daily price change on NSE",
      "flag": null
     },
@@ -1580,7 +1532,7 @@
      "title": "MASKINVEST",
      "url": "https://www.nseindia.com/get-quotes/equity?symbol=MASKINVEST",
      "source": "-17.55% · ₹116.03",
-     "time": "2026-12-25T18:08:14.261080+00:00",
+     "time": "2026-12-26T00:46:12.466498+00:00",
      "summary": "Daily price change on NSE",
      "flag": null
     },
@@ -1588,7 +1540,7 @@
      "title": "BOSCHLTD",
      "url": "https://www.nseindia.com/get-quotes/equity?symbol=BOSCHLTD",
      "source": "-11.31% · ₹2,900.00",
-     "time": "2026-12-25T18:08:14.261080+00:00",
+     "time": "2026-12-26T00:46:12.466498+00:00",
      "summary": "Daily price change on NSE",
      "flag": null
     }
@@ -1602,7 +1554,7 @@
      "title": "24K Gold (₹/10g)",
      "url": "https://api.gold-api.com/price/XAU",
      "source": "₹108,665 / 10g",
-     "time": "2026-12-25T18:08:12+00:00",
+     "time": "2026-12-26T00:46:13+00:00",
      "summary": "Global spot equivalent; excludes Indian duties, GST, and local premiums.",
      "flag": null
     },
